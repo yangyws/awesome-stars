@@ -1,6 +1,6 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-220-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-232-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-29-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
@@ -14,11 +14,11 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (5)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (77)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (79)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(16)`
 - [開源模擬器專案 (Emulators)](#emulators) `(20)`
-- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(20)`
-- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(12)`
+- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(21)`
+- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(13)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(9)`
 
 ### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (18)
@@ -26,15 +26,15 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(3)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (87)
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (89)
 - [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(44)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(15)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(15)`
-- [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(13)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(16)`
+- [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (24)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(10)`
-- [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(12)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (30)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(11)`
+- [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(17)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(2)`
 
 ---
@@ -77,9 +77,9 @@
 | [**wang1025475397/Pegasus_GameRomManager**](https://github.com/wang1025475397/Pegasus_GameRomManager) | ❌ 否 | Pegasus 遊戲 ROM 管理工具，支援線上抓取遊戲媒體與封面資訊 |
 | [**retrohrai/Releases**](https://github.com/retrohrai/Releases) | ❌ 否 | RetroHR 發布庫，掌機復古遊戲相關支援套件 |
 | [**JoeCorrell/wemu-release**](https://github.com/JoeCorrell/wemu-release) | ❌ 否 | wemu 掌機模擬與啟動器發布版本 |
-| [**VaderChen/AppleJuice**](https://github.com/VaderChen/AppleJuice) | ✅ 是 | Windows compatibility layer and native launcher for Apple Silicon Macs. Statically links AppleJuiceKernel for x86/x64 execution and maps Windows APIs to macOS and Metal. |
-| [**VivaLaVent/ps5-bazzite-deck**](https://github.com/VivaLaVent/ps5-bazzite-deck) | ✅ 是 | Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5 |
-| [**EstebanPdN/zelda-tmc-3ds**](https://github.com/EstebanPdN/zelda-tmc-3ds) | ✅ 是 | Native Nintendo 3DS port of The Legend of Zelda: The Minish Cap based on Project Picori |
+| [**VaderChen/AppleJuice**](https://github.com/VaderChen/AppleJuice) | ✅ 是 | Apple Silicon Mac 原生 Windows 相容層與啟動器，靜態連結 AppleJuiceKernel 執行 x86/x64 程式並將 Windows API 映射至 macOS 與 Metal |
+| [**VivaLaVent/ps5-bazzite-deck**](https://github.com/VivaLaVent/ps5-bazzite-deck) | ✅ 是 | 將 PS5 改造成 Steam 主機：搭載 Bazzite 與 Steam 遊戲模式並支援一鍵更新 |
+| [**EstebanPdN/zelda-tmc-3ds**](https://github.com/EstebanPdN/zelda-tmc-3ds) | ✅ 是 | 基於 Project Picori 開發的《薩爾達傳說：縮小帽》Nintendo 3DS 原生移植版 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -102,12 +102,12 @@
 | [**rfandango/XenDroid**](https://github.com/rfandango/XenDroid) | ✅ 是 | XenDroid 模擬器相關核心與執行環境移植 |
 | [**google-research/harness2**](https://github.com/google-research/harness2) | ✅ 是 | 暫無描述 |
 | [**Roberto-Nessy/OoT3D_Standalone_Free_Cam**](https://github.com/Roberto-Nessy/OoT3D_Standalone_Free_Cam) | ✅ 是 | 暫無描述 |
-| [**Eglantine-Community/Eglantine**](https://github.com/Eglantine-Community/Eglantine) | ✅ 是 | An experimental Switch 2 Emulator built for Windows, Linux and MacOS. |
-| [**phforner0/Xendroid-Plus**](https://github.com/phforner0/Xendroid-Plus) | ✅ 是 | Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience. |
-| [**EstebanPdN/starwing-3ds**](https://github.com/EstebanPdN/starwing-3ds) | ✅ 是 | Nintendo 3DS dual-screen port of Star Fox / Starwing (SNES), based on Starfox Enhanced. |
-| [**EstebanPdN/zelda-alttp-3ds**](https://github.com/EstebanPdN/zelda-alttp-3ds) | ✅ 是 | Nintendo 3DS dual-screen port of Zelda A Link to the Past based on zelda3 |
-| [**abduzeedo/mapc-engine**](https://github.com/abduzeedo/mapc-engine) | ✅ 是 | The open-source game-running core of MaPC: Wine engines, graphics backends, store integrations and the mapc CLI |
-| [**nachoverdon/Dolphin-MMJR2**](https://github.com/nachoverdon/Dolphin-MMJR2) | ✅ 是 | Dolphin \|MMJR2\| is a Gamecube/Wii Emulator for Android devices; based on Dolphin Official dev source code. Hence, the aim is to get the newer features, fixes, updates of Dolphin Official BUT with the performance improvements  of Dolphin \|MMJR\| (work-in-progress) |
+| [**Eglantine-Community/Eglantine**](https://github.com/Eglantine-Community/Eglantine) | ✅ 是 | 支援 Windows、Linux 與 macOS 的實驗性 Switch 2 模擬器 |
+| [**phforner0/Xendroid-Plus**](https://github.com/phforner0/Xendroid-Plus) | ✅ 是 | Xendroid 強化分支，推進 Android 平台的 Xbox 360 模擬效能、遊戲相容性與影音表現 |
+| [**EstebanPdN/starwing-3ds**](https://github.com/EstebanPdN/starwing-3ds) | ✅ 是 | 基於 Starfox Enhanced 的 SNES《星際火狐》Nintendo 3DS 雙螢幕移植版 |
+| [**EstebanPdN/zelda-alttp-3ds**](https://github.com/EstebanPdN/zelda-alttp-3ds) | ✅ 是 | 基於 zelda3 的《薩爾達傳說：眾神的三角神力》Nintendo 3DS 雙螢幕移植版 |
+| [**abduzeedo/mapc-engine**](https://github.com/abduzeedo/mapc-engine) | ✅ 是 | MaPC 的開源遊戲執行核心：整合 Wine 引擎、圖形後端、商店串接與 mapc CLI |
+| [**nachoverdon/Dolphin-MMJR2**](https://github.com/nachoverdon/Dolphin-MMJR2) | ✅ 是 | Dolphin MMJR2（GameCube / Wii 模擬器 Android 效能優化分支） |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -116,6 +116,7 @@
 
 | 儲存庫名稱 | 提供程式碼 | 專案定位與亮點特色 |
 | :--- | :---: | :--- |
+| [**lonewolf0622/HelixSR**](https://github.com/lonewolf0622/HelixSR) | ✅ 是 | 讓舊顯示卡與 Steam Deck 透過一般 GPU Compute Shader 執行 DLSS 與 FSR 4 超解析及補幀 |
 | [**keiretrogaming/pulse**](https://github.com/keiretrogaming/pulse) | ✅ 是 | Android 掌機 CPU/GPU 頻率調節工具（免 Root / PServer 調校） |
 | [**stormpanda/megingiard**](https://github.com/stormpanda/megingiard) | ✅ 是 | Android 掌機效能與驅動增強輔助模組 |
 | [**magiobus/thortranslate**](https://github.com/magiobus/thortranslate) | ✅ 是 | AYN Thor 掌機專用螢幕即時 OCR 翻譯與解說工具 |
@@ -134,8 +135,8 @@
 | [**igawa6/dusklight**](https://github.com/igawa6/dusklight) | ✅ 是 | Dusklight 移植專案之社群維護分支 |
 | [**huangqian8/SwitchScript**](https://github.com/huangqian8/SwitchScript) | ✅ 是 | 任天堂 Switch 大氣層客製化引導整合包產生指令碼 |
 | [**easyworld/hekate**](https://github.com/easyworld/hekate) | ✅ 是 | 任天堂 Switch 繁體/簡體中文圖形介面引導載入程式 (Hekate) |
-| [**Sanster/IOPaint**](https://github.com/Sanster/IOPaint) | ✅ 是 | Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures. |
-| [**wesbos/3d-model-anything**](https://github.com/wesbos/3d-model-anything) | ✅ 是 | Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser. |
+| [**Sanster/IOPaint**](https://github.com/Sanster/IOPaint) | ✅ 是 | 由先進 AI 模型驅動的圖片修補工具，可移除照片中的多餘物件、瑕疵或路人（支援 Stable Diffusion 重繪） |
+| [**wesbos/3d-model-anything**](https://github.com/wesbos/3d-model-anything) | ✅ 是 | 利用 iPhone LiDAR 與照片拍攝重建可編輯的 Three.js 3D 房間模型並在瀏覽器中瀏覽 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -149,13 +150,14 @@
 | [**brunodev85/winlator**](https://github.com/brunodev85/winlator) | ✅ 是 | 經典 Android 執行 Windows (x86_64) 應用程式與 PC 遊戲之轉譯容器 |
 | [**Producdevity/gamehub-lite**](https://github.com/Producdevity/gamehub-lite) | ✅ 是 | GameHub Lite 社群維護修改版，支援掌機遊戲啟動 |
 | [**The412Banner/BannerHub**](https://github.com/The412Banner/BannerHub) | ✅ 是 | GameHub ReVanced 增強版，擴展 GOG、Epic 支援與介面自訂 |
-| [**eugeniosegala/MAKO**](https://github.com/eugeniosegala/MAKO) | ✅ 是 | Next-generation, Vulkan-powered graphics layer for Linux gaming, bringing frame generation, scaling and more,  to Steam Deck, Steam Machine and desktop Linux. |
-| [**kuscholar/iDeck**](https://github.com/kuscholar/iDeck) | ✅ 是 | iDeck brings the Steam Big Picture experience to iOS |
-| [**fxgl/steamac**](https://github.com/fxgl/steamac) | ✅ 是 | Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound |
-| [**KytyPS5/KytyPS5**](https://github.com/KytyPS5/KytyPS5) | ✅ 是 | PlayStation 5 translation layer for Windows, Linux and macOS |
-| [**tarek369/KytyPS5-Android**](https://github.com/tarek369/KytyPS5-Android) | ✅ 是 | KytyPS5 Android port: PS5 games on Android ARM64 (FEXCore JIT + Vulkan on Mesa Turnip/Adreno). Status, roadmap and contributor guide in docs/android. |
-| [**erickmendes22/KytyPS5Plus-Android**](https://github.com/erickmendes22/KytyPS5Plus-Android) | ✅ 是 | KytyPS5 Android port: PS5 games on Android ARM64 (FEXCore JIT + Vulkan on Mesa Turnip/Adreno). Status, roadmap and contributor guide in docs/android. |
-| [**boykopovar/AnyPS5**](https://github.com/boykopovar/AnyPS5) | ✅ 是 | Tool for automatic PS5 executables porting to Linux and Windows |
+| [**ValveSoftware/Proton**](https://github.com/ValveSoftware/Proton) | ✅ 是 | Valve 官方基於 Wine 與各組件打造的 Steam Play Windows 遊戲相容層 |
+| [**eugeniosegala/MAKO**](https://github.com/eugeniosegala/MAKO) | ✅ 是 | 基於 Vulkan 的新一代 Linux 遊戲圖形層，為 Steam Deck 與桌面 Linux 帶來補幀與畫質縮放 |
+| [**kuscholar/iDeck**](https://github.com/kuscholar/iDeck) | ✅ 是 | 將 Steam Big Picture 大螢幕遊戲體驗帶到 iOS 裝置 |
+| [**fxgl/steamac**](https://github.com/fxgl/steamac) | ✅ 是 | 在 Apple Silicon Mac 上透過輕量虛擬機（libkrun + Venus + MoltenVK）執行 Valve 官方 ARM64 SteamOS |
+| [**KytyPS5/KytyPS5**](https://github.com/KytyPS5/KytyPS5) | ✅ 是 | 支援 Windows、Linux 與 macOS 的 PlayStation 5 轉譯相容層 |
+| [**tarek369/KytyPS5-Android**](https://github.com/tarek369/KytyPS5-Android) | ✅ 是 | KytyPS5 Android 移植版：透過 FEXCore JIT 與 Mesa Turnip/Adreno 在 Android ARM64 執行 PS5 遊戲 |
+| [**erickmendes22/KytyPS5Plus-Android**](https://github.com/erickmendes22/KytyPS5Plus-Android) | ✅ 是 | KytyPS5 Android 強化移植版：透過 FEXCore JIT 與 Mesa Turnip/Adreno 在 Android ARM64 執行 PS5 遊戲 |
+| [**boykopovar/AnyPS5**](https://github.com/boykopovar/AnyPS5) | ✅ 是 | 將 PS5 執行檔自動移植至 Linux 與 Windows 的工具 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -170,9 +172,9 @@
 | [**sezanzeb/input-remapper**](https://github.com/sezanzeb/input-remapper) | ✅ 是 | Linux / 掌機裝置按鍵映射與巨集客製化工具 |
 | [**SplitScreen-Me/splitscreenme-nucleus**](https://github.com/SplitScreen-Me/splitscreenme-nucleus) | ✅ 是 | Nucleus Co-op 本地多人分割螢幕同樂多開管理工具 |
 | [**DM74164/TaskbarPopup**](https://github.com/DM74164/TaskbarPopup) | ✅ 是 | Windows 10/11即用即走式任务栏：窗口最大化时自动藏起任务栏并铺满屏幕，使用按键快捷呼出迷你任务栏。Windows 10/11 Use-and-Go Taskbar: auto-hides and lets the window fill the screen whenever it's maximized; a hotkey instantly summons a mini taskbar. |
-| [**playportdev/playport**](https://github.com/playportdev/playport) | ✅ 是 | Playport runs Windows games, 64-bit and now 32-bit, on a stock, non-jailbroken iPhone. Install a game from your library onto the phone, pick up a controller and press Play. The game runs on the phone's own CPU and GPU: no PC, no cloud, no stream. |
-| [**HeyOkay/HaloBattery**](https://github.com/HeyOkay/HaloBattery) | ✅ 是 | Battery levels in the Windows tray - from mice, keyboards, headsets and controllers to health trackers and smart home devices. |
-| [**distilledorion-sketch/Initial-D-Arcade-Stage-3-Reimagined**](https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Reimagined) | ✅ 是 | Fan-made Initial D Arcade Stage 3 project with Unity rendering, native gameplay, online battles, community times and replays. |
+| [**playportdev/playport**](https://github.com/playportdev/playport) | ✅ 是 | 在未越獄的 iPhone 上本機執行 64 位元與 32 位元 Windows 遊戲（免串流、免雲端） |
+| [**HeyOkay/HaloBattery**](https://github.com/HeyOkay/HaloBattery) | ✅ 是 | 在 Windows 系統匣即時顯示滑鼠、鍵盤、耳機、手把與智慧裝置的電池電量 |
+| [**distilledorion-sketch/Initial-D-Arcade-Stage-3-Reimagined**](https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Reimagined) | ✅ 是 | 以 Unity 重製的《頭文字D Arcade Stage 3》粉絲專案，支援原生玩法、線上對戰與排行榜重播 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -244,41 +246,41 @@
 | [**onyx-dot-app/onyx**](https://github.com/onyx-dot-app/onyx) | ✅ 是 | 企業級開源 AI 知識庫檢索與多模型對話平台 (原 Danswer) |
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ❌ 否 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
-| [**Derrors/iphone-control**](https://github.com/Derrors/iphone-control) | ✅ 是 | Control a real USB-connected iPhone from Linux (no Mac, no paid developer account) and expose it to AI agents as MCP tools |
-| [**openabdev/openab-computer**](https://github.com/openabdev/openab-computer) | ✅ 是 | OpenAB Computer: lend a Mac or Linux desktop to an agent over MCP (reverse attach, switchboard) |
-| [**isair/jarvis**](https://github.com/isair/jarvis) | ✅ 是 | A 100% private and local AI assistant for your desktop. Always present, able to jump into conversations. Supports unlimited MCP tools and unlimited memory with self-learning. Free WisprFlow alternative with its dictation support. Runs on macOS, Windows and Linux. |
-| [**mjmirza/app-store-compliance**](https://github.com/mjmirza/app-store-compliance) | ✅ 是 | Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. |
-| [**EL4CTEO/fast-anything**](https://github.com/EL4CTEO/fast-anything) | ✅ 是 | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R. |
-| [**INK-Q/agy-fast**](https://github.com/INK-Q/agy-fast) | ✅ 是 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. |
-| [**FoundationAgents/MetaGPT**](https://github.com/FoundationAgents/MetaGPT) | ✅ 是 | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming |
-| [**lobehub/lobehub**](https://github.com/lobehub/lobehub) | ✅ 是 | 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week. |
+| [**Derrors/iphone-control**](https://github.com/Derrors/iphone-control) | ✅ 是 | 從 Linux 透過 USB 控制實體 iPhone（免 Mac 與付費開發者帳號）並暴露為 AI 代理 MCP 工具 |
+| [**openabdev/openab-computer**](https://github.com/openabdev/openab-computer) | ✅ 是 | OpenAB Computer：透過 MCP 將 Mac 或 Linux 桌面操作能力開放給 AI 代理 |
+| [**isair/jarvis**](https://github.com/isair/jarvis) | ✅ 是 | 100% 私密本地化的桌面 AI 助理，支援無限 MCP 工具、自我學習記憶與本地語音聽寫（跨平台免費 Wispr Flow 替代品） |
+| [**mjmirza/app-store-compliance**](https://github.com/mjmirza/app-store-compliance) | ✅ 是 | App Store 與 Google Play 送審合規檢查手冊與 AI 技能，涵蓋 128 種退件模式與隱私清單驗證 |
+| [**EL4CTEO/fast-anything**](https://github.com/EL4CTEO/fast-anything) | ✅ 是 | 免整個重寫成 Rust：先剖析程式效能瓶頸，只用 AI 代理將最慢的 5% 熱點函式改寫並驗證行為一致 |
+| [**INK-Q/agy-fast**](https://github.com/INK-Q/agy-fast) | ✅ 是 | Google Antigravity 無侵入式 MCP 加速外掛，大幅減少 LLM 往返輪次、Token 消耗與上傳流量 |
+| [**FoundationAgents/MetaGPT**](https://github.com/FoundationAgents/MetaGPT) | ✅ 是 | MetaGPT 多代理協作框架：以標準作業流程驅動 AI 軟體團隊開發 |
+| [**lobehub/lobehub**](https://github.com/lobehub/lobehub) | ✅ 是 | LobeHub 超級代理協作平台：將可自主完成任務並持續進化的 AI 代理加入團隊日常對話 |
 | [**stormpanda/better-dual-screen-assistant**](https://github.com/stormpanda/better-dual-screen-assistant) | ✅ 是 | 暫無描述 |
-| [**AndrianLeah/ai-remove-lightcraft**](https://github.com/AndrianLeah/ai-remove-lightcraft) | ✅ 是 | Remove objects, people and reflections from photos with local AI, inside LightCraft and Chromaforge or on its own, written back into a RAW DNG |
-| [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | ✅ 是 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated |
-| [**rtk-ai/rtk**](https://github.com/rtk-ai/rtk) | ✅ 是 | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies |
-| [**HKUDS/nanobot**](https://github.com/HKUDS/nanobot) | ✅ 是 | Your lightweight open-source personal agent. |
-| [**nightly-labs/openbot**](https://github.com/nightly-labs/openbot) | ✅ 是 | A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration. |
-| [**WealthyV/openchatx-mcp**](https://github.com/WealthyV/openchatx-mcp) | ✅ 是 | Turn ChatGPT into a local agent runtime. Operate your computer, use local tools, discover MCP servers, and delegate work to your own models through one MCP connection. |
-| [**HKUDS/CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | ✅ 是 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
-| [**TauricResearch/TradingAgents**](https://github.com/TauricResearch/TradingAgents) | ✅ 是 | TradingAgents: Towards Agentic Finance Research |
-| [**morluto/rea**](https://github.com/morluto/rea) | ✅ 是 | Reverse engineer anything with agents, from app behavior down to native binaries. |
-| [**mastercook777/Heimdall-AYN-Thor-Assistant**](https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant) | ✅ 是 | An open-source lower-screen assistant for AYN Thor. |
+| [**AndrianLeah/ai-remove-lightcraft**](https://github.com/AndrianLeah/ai-remove-lightcraft) | ✅ 是 | 整合於 LightCraft 與 Chrome 的本地 AI 照片修補工具，移除物件、路人與反光 |
+| [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | ✅ 是 | Ruflo 代理編排框架：部署多角色協作群集（Swarm）、協調自主工作流並原生整合 Claude Code / Codex |
+| [**rtk-ai/rtk**](https://github.com/rtk-ai/rtk) | ✅ 是 | 單一執行檔 Rust CLI 代理工具，可替常見開發指令減少 60–90% 的 LLM Token 消耗 |
+| [**HKUDS/nanobot**](https://github.com/HKUDS/nanobot) | ✅ 是 | 輕量級開源個人 AI 代理框架 |
+| [**nightly-labs/openbot**](https://github.com/nightly-labs/openbot) | ✅ 是 | 本地優先的桌面 AI 隊友工作區，支援 Codex、Claude 與 Grok 搭配跨平台行動遠端控制 |
+| [**WealthyV/openchatx-mcp**](https://github.com/WealthyV/openchatx-mcp) | ✅ 是 | 將 ChatGPT 變成可操作電腦、呼叫本地工具與連結外部知識庫的本地代理執行環境 |
+| [**HKUDS/CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | ✅ 是 | CLI-Anything：讓所有專業軟體都能變成 AI 代理原生可用的命令列工具 |
+| [**TauricResearch/TradingAgents**](https://github.com/TauricResearch/TradingAgents) | ✅ 是 | TradingAgents：面向金融研究的多代理協作交易分析框架 |
+| [**morluto/rea**](https://github.com/morluto/rea) | ✅ 是 | 透過 AI 代理從應用程式行為一路逆向工程至原生二進位檔 |
+| [**mastercook777/Heimdall-AYN-Thor-Assistant**](https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant) | ✅ 是 | 專為 AYN Thor 雙螢幕掌機打造的開源下螢幕智慧助理 |
 | [**mars-tw/anti-gambling-trader-tw**](https://github.com/mars-tw/anti-gambling-trader-tw) | ✅ 是 | 免費開源的投資反詐、交易統計與自動化交易程式工具：預設 PaperBroker，提供 14 種券商／交易所選項；交易紀錄分析在本機執行。 |
-| [**anthropics/claude-code**](https://github.com/anthropics/claude-code) | ✅ 是 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
-| [**Tencent/WeKnora**](https://github.com/Tencent/WeKnora) | ✅ 是 | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. |
-| [**rohitg00/ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) | ✅ 是 | Learn AI Engineering! Learn it. Build it. Ship it for others. |
-| [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | ✅ 是 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
-| [**stablyai/orca**](https://github.com/stablyai/orca) | ✅ 是 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| [**dickwu/apple-design-skill**](https://github.com/dickwu/apple-design-skill) | ✅ 是 | Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex. |
-| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | ✅ 是 | Agent S: the state-of-the-art open source computer use agents |
-| [**CoplayDev/unity-mcp**](https://github.com/CoplayDev/unity-mcp) | ✅ 是 | Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity. |
-| [**gptme/gptme**](https://github.com/gptme/gptme) | ✅ 是 | Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top! |
-| [**mvanhorn/cli-printing-press**](https://github.com/mvanhorn/cli-printing-press) | ✅ 是 | Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands. |
-| [**IvanMurzak/Unity-MCP**](https://github.com/IvanMurzak/Unity-MCP) | ✅ 是 | AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free. |
-| [**vectorize-io/hindsight**](https://github.com/vectorize-io/hindsight) | ✅ 是 | Hindsight: Agent Memory That Learns |
-| [**iFurySt/open-browser-use**](https://github.com/iFurySt/open-browser-use) | ✅ 是 | 🔮 Platform-neutral Browser Use for AI agents: real Chrome automation with a CLI + SDKs, no lock-in, dead simple. |
-| [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | ✅ 是 | 🙌 OpenHands: AI-Driven Development |
-| [**pardnchiu/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ✅ 是 | A local AI agent harness in Go that runs 24/7 with auto-built tools, MCP, and Ollama |
+| [**anthropics/claude-code**](https://github.com/anthropics/claude-code) | ✅ 是 | Anthropic 官方終端機 AI 寫程式代理工具，能理解程式碼庫並透過自然語言加速開發 |
+| [**Tencent/WeKnora**](https://github.com/Tencent/WeKnora) | ✅ 是 | 騰訊開源 LLM 知識庫平台：將原始文件轉為可查詢的 RAG、知識圖譜與自主代理 |
+| [**rohitg00/ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) | ✅ 是 | 從零學習、實作並部署 AI 工程的完整開源教材 |
+| [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | ✅ 是 | 阿里巴巴開源混合架構 AI 程式碼審查工具，結合確定性管線與 LLM 代理進行精準逐行審查 |
+| [**stablyai/orca**](https://github.com/stablyai/orca) | ✅ 是 | 使用既有訂閱（如 Claude Code、Grok、Agy、Codex）在桌面、手機與遠端執行機器人艦隊 |
+| [**dickwu/apple-design-skill**](https://github.com/dickwu/apple-design-skill) | ✅ 是 | 基於 Apple 人機介面指南（HIG）的跨平台 UI/UX 設計審查技能 |
+| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | ✅ 是 | Agent S：開源的電腦桌面操作（Computer Use）代理框架 |
+| [**CoplayDev/unity-mcp**](https://github.com/CoplayDev/unity-mcp) | ✅ 是 | Unity MCP 橋接器，讓 AI 助理直接在 Unity 編輯器管理資源、控制場景與編輯腳本 |
+| [**gptme/gptme**](https://github.com/gptme/gptme) | ✅ 是 | 在終端機運作的本地 AI 代理，配備終端、寫程式與瀏覽網頁工具以建立持久自主代理 |
+| [**mvanhorn/cli-printing-press**](https://github.com/mvanhorn/cli-printing-press) | ✅ 是 | 專為 AI 代理設計的 CLI 生成與 API 探索工具，支援 SQLite 同步與離線搜尋 |
+| [**IvanMurzak/Unity-MCP**](https://github.com/IvanMurzak/Unity-MCP) | ✅ 是 | 專為 Unity 引擎打造的 AI 技能、MCP 工具與 CLI，一行程式碼即可將 C# 方法轉為工具 |
+| [**vectorize-io/hindsight**](https://github.com/vectorize-io/hindsight) | ✅ 是 | Hindsight：具備自我學習能力的 AI 代理長期記憶系統 |
+| [**iFurySt/open-browser-use**](https://github.com/iFurySt/open-browser-use) | ✅ 是 | 平台中立的 AI 瀏覽器自動化工具，提供 CLI 與多語言 SDK 直接操作真實 Chrome 分頁 |
+| [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | ✅ 是 | OpenHands：AI 驅動的自動化軟體開發代理平台 |
+| [**pardnchiu/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ✅ 是 | Go 語言開發的本地 24/7 AI 代理執行框架，支援自動建置工具、MCP 與 Ollama |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -296,12 +298,12 @@
 | [**voidful/hung-yi-lee-skill**](https://github.com/voidful/hung-yi-lee-skill) | ✅ 是 | 蒸餾李宏毅老師深度學習與 Karpathy LLM 概念之 Agent 技能模組 |
 | [**htdt/godogen**](https://github.com/htdt/godogen) | ✅ 是 | 利用 Claude Code / Codex 自主進行 Godot 與 Bevy 遊戲開發的 AI 系統 |
 | [**nexu-io/open-design**](https://github.com/nexu-io/open-design) | ✅ 是 | AI 程式設計代理的 UI 設計與視覺規範外掛 |
-| [**StayLameBro/backburner**](https://github.com/StayLameBro/backburner) | ✅ 是 | Your iPhone helps your Mac run a 27B model: faster prompt reading and more context over a USB-C cable |
-| [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | ✅ 是 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
-| [**multica-ai/andrej-karpathy-skills**](https://github.com/multica-ai/andrej-karpathy-skills) | ❌ 否 | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. |
-| [**xingkongliang/skills-manager**](https://github.com/xingkongliang/skills-manager) | ✅ 是 | A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. |
-| [**typesafe-ai/skills**](https://github.com/typesafe-ai/skills) | ❌ 否 | Agent skills for building with TypeSafe's System One API |
-| [**kerpopule/hermes-jev-skills**](https://github.com/kerpopule/hermes-jev-skills) | ✅ 是 | Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex) |
+| [**StayLameBro/backburner**](https://github.com/StayLameBro/backburner) | ✅ 是 | 透過 USB-C 讓 iPhone 協助 Mac 跑 27B 模型，提升長提示詞讀取速度與上下文容量 |
+| [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | ✅ 是 | 用於多階段程式碼安全稽核的編碼代理技能，產出可獨立驗證的機器可讀結果 |
+| [**multica-ai/andrej-karpathy-skills**](https://github.com/multica-ai/andrej-karpathy-skills) | ❌ 否 | 基於 Andrej Karpathy 對 LLM 寫程式常見失誤觀察所整理的 CLAUDE.md 行為準則 |
+| [**xingkongliang/skills-manager**](https://github.com/xingkongliang/skills-manager) | ✅ 是 | 輕量桌面應用程式，跨 50+ AI 開發工具統一管理、同步與整理 Agent Skills |
+| [**typesafe-ai/skills**](https://github.com/typesafe-ai/skills) | ❌ 否 | 用於搭配 TypeSafe System One API 開發的 Agent Skills 集合 |
+| [**kerpopule/hermes-jev-skills**](https://github.com/kerpopule/hermes-jev-skills) | ✅ 是 | 提供 Hermes、Claude Code 與 Codex 使用的模型路由、記憶壓縮與瀏覽器操作技能 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -318,13 +320,14 @@
 | [**Mininglamp-AI/Mano-P**](https://github.com/Mininglamp-AI/Mano-P) | ✅ 是 | 開源邊緣裝置視覺-語言-動作 (GUI-VLA) 操控模型 |
 | [**Edge0-AI/Edge0**](https://github.com/Edge0-AI/Edge0) | ✅ 是 | 邊緣端 AI 自動化與推論架構專案 |
 | [**ornith-ai/Ornith-1**](https://github.com/ornith-ai/Ornith-1) | ✅ 是 | 輕量化多模態邊緣推論模型專案 |
-| [**hiyouga/LlamaFactory**](https://github.com/hiyouga/LlamaFactory) | ✅ 是 | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
-| [**john-rocky/lama-cleaner-iOS**](https://github.com/john-rocky/lama-cleaner-iOS) | ✅ 是 | iPhone/iPad version of lama cleaner |
-| [**wudijimao/Inpaint-iOS**](https://github.com/wudijimao/Inpaint-iOS) | ✅ 是 | A free and open-source inpainting app powered by coreml on iPhone / iPad / MacBook with M CPU. |
-| [**Arthur-Ficial/apfel**](https://github.com/Arthur-Ficial/apfel) | ✅ 是 | The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads. |
-| [**jasoncheng7115/jt-ipam**](https://github.com/jasoncheng7115/jt-ipam) | ✅ 是 | A self-hosted, integration-focused IPAM, independently developed with an operation flow familiar to phpIPAM users, deeply integrated with multiple DNS servers, LibreNMS, OPNsense, Proxmox VE, Wazuh, and a local LLM. |
-| [**andrew-waters/orchard**](https://github.com/andrew-waters/orchard) | ✅ 是 | The native UI for Apple Containers and (o)MLX sandboxes, written in swift as a replacement for docker desktop |
-| [**cactus-compute/cactus**](https://github.com/cactus-compute/cactus) | ✅ 是 | Sub-50mb agentic, voice and vision intelligence for consumer devices. |
+| [**btsouth/omakade**](https://github.com/btsouth/omakade) | ✅ 是 | 為 Omarchy 打造的簡潔本地優先遊戲庫介面 |
+| [**hiyouga/LlamaFactory**](https://github.com/hiyouga/LlamaFactory) | ✅ 是 | 高效率微調超過 100 種大型語言模型與視覺語言模型的統一框架 |
+| [**john-rocky/lama-cleaner-iOS**](https://github.com/john-rocky/lama-cleaner-iOS) | ✅ 是 | LaMa Cleaner AI 圖片修補工具的 iPhone / iPad 版本 |
+| [**wudijimao/Inpaint-iOS**](https://github.com/wudijimao/Inpaint-iOS) | ✅ 是 | 支援 CoreML 的開源圖片修補 App，可在 iPhone、iPad 與 Apple Silicon Mac 離線去物件 |
+| [**Arthur-Ficial/apfel**](https://github.com/Arthur-Ficial/apfel) | ✅ 是 | 直接呼叫 macOS 內建 Apple Intelligence 的免費本地 AI 工具（含 CLI、OpenAI 相容伺服器與對話模式） |
+| [**jasoncheng7115/jt-ipam**](https://github.com/jasoncheng7115/jt-ipam) | ✅ 是 | 自託管 IP 位址管理系統（IPAM），深度整合 DNS、LibreNMS、OPNsense、Proxmox VE 與本地 LLM |
+| [**andrew-waters/orchard**](https://github.com/andrew-waters/orchard) | ✅ 是 | 專為 Apple Containers 與 (o)MLX 沙盒打造的原生 Swift 圖形介面，作為 Docker Desktop 替代品 |
+| [**cactus-compute/cactus**](https://github.com/cactus-compute/cactus) | ✅ 是 | 小於 50MB 的終端裝置代理、語音與視覺智慧引擎 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -341,11 +344,12 @@
 | [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) | ✅ 是 | 香港大學開源終身個人化 AI 家教輔導系統 |
 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | ✅ 是 | 即時全球地緣與情報監控儀表板 (WorldMonitor) |
 | [**bilawalsidhu/gods-eye-view**](https://github.com/bilawalsidhu/gods-eye-view) | ✅ 是 | 真實開源空間情報與 3D 地球衛星軌跡即時視覺化模擬器 |
-| [**sherlock-project/sherlock**](https://github.com/sherlock-project/sherlock) | ✅ 是 | Hunt down social media accounts by username across social networks |
+| [**yuhuan-dev/antigravity-usage-monitor**](https://github.com/yuhuan-dev/antigravity-usage-monitor) | ✅ 是 | Google Antigravity 即時用量監控工具，追蹤 Token、上下文視窗、配額、TPS、TTFT 與子代理分析 |
+| [**sherlock-project/sherlock**](https://github.com/sherlock-project/sherlock) | ✅ 是 | 透過使用者名稱跨各大社群網站搜尋帳號蹤跡的開源工具 |
 | [**hiroi-sora/Umi-OCR**](https://github.com/hiroi-sora/Umi-OCR) | ✅ 是 | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 |
-| [**alibaba/zvec**](https://github.com/alibaba/zvec) | ✅ 是 | A lightweight, lightning-fast, in-process vector database |
-| [**exelban/stats**](https://github.com/exelban/stats) | ✅ 是 | macOS system monitor in your menu bar |
-| [**awlevin/typesafe-computer-use**](https://github.com/awlevin/typesafe-computer-use) | ✅ 是 | Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS. |
+| [**alibaba/zvec**](https://github.com/alibaba/zvec) | ✅ 是 | 阿里巴巴開源的輕量級、高速同行程向量資料庫 |
+| [**exelban/stats**](https://github.com/exelban/stats) | ✅ 是 | 常駐於 macOS 選單列的開源系統資源監控工具 |
+| [**awlevin/typesafe-computer-use**](https://github.com/awlevin/typesafe-computer-use) | ✅ 是 | 低成本 macOS 桌面操作代理：結合螢幕 OCR 與 TypeSafe 模型分類自動點擊操作 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -365,11 +369,12 @@
 | [**AdventDevInc/kudu**](https://github.com/AdventDevInc/kudu) | ✅ 是 | 跨平台 (Win/Mac/Linux) 開源垃圾清理、快取掃描與安全管理工具 |
 | [**builtbybel/FluentTweaker**](https://github.com/builtbybel/FluentTweaker) | ✅ 是 | 微軟風格 Fluent 介面之 Windows 深度調校輔助工具 |
 | [**apple/container**](https://github.com/apple/container) | ✅ 是 | Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具 |
-| [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative |
-| [**builtbybel/Bloatynosy**](https://github.com/builtbybel/Bloatynosy) | ✅ 是 | The Windows debloater. |
-| [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ✅ 是 | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. |
-| [**opennookorg/betterwispr**](https://github.com/opennookorg/betterwispr) | ✅ 是 | Free, open-source, local-first dictation app for macOS. Hold a shortcut, speak, and text is typed into any app. On-device speech-to-text with Whisper, Parakeet and Apple speech. Private, offline, open-source Wispr Flow alternative. |
-| [**awesome-selfhosted/awesome-selfhosted**](https://github.com/awesome-selfhosted/awesome-selfhosted) | ❌ 否 | A list of Free Software network services and web applications which can be hosted on your own servers |
+| [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles) | ✅ 是 | Rust 開發的高速跨平台檔案管理器，支援分頁、雙欄、壓縮檔當資料夾與即時預覽 |
+| [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | 支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案 |
+| [**builtbybel/Bloatynosy**](https://github.com/builtbybel/Bloatynosy) | ✅ 是 | Windows 系統精簡與多餘預載移除工具 |
+| [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ✅ 是 | 透過 Wi-Fi 精簡 Android / Google TV 預載程式，打造類 Apple TV 簡潔首頁 |
+| [**opennookorg/betterwispr**](https://github.com/opennookorg/betterwispr) | ✅ 是 | macOS 開源本地優先語音聽寫 App，支援 Whisper、Parakeet 與 Apple 語音（離線隱私替代 Wispr Flow） |
+| [**awesome-selfhosted/awesome-selfhosted**](https://github.com/awesome-selfhosted/awesome-selfhosted) | ❌ 否 | 可自行架設於私有伺服器的免費開源網路服務與網頁應用大全 |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -378,6 +383,10 @@
 
 | 儲存庫名稱 | 提供程式碼 | 專案定位與亮點特色 |
 | :--- | :---: | :--- |
+| [**flameshot-org/flameshot**](https://github.com/flameshot-org/flameshot) | ✅ 是 | 簡潔強大的跨平台開源螢幕截圖與標註軟體 |
+| [**we-promise/sure**](https://github.com/we-promise/sure) | ✅ 是 | 開源個人財務管理與資產追蹤應用（支援自託管與 MCP／API 整合） |
+| [**FortoGraphy/prism-download-manager**](https://github.com/FortoGraphy/prism-download-manager) | ✅ 是 | 免費開源跨平台 IDM 替代方案（最高 32 連線、影音／MP3／BT 下載與斷點續傳） |
+| [**sudo-py-dev/reclaim**](https://github.com/sudo-py-dev/reclaim) | ✅ 是 | Rust 開發的桌面檔案救援工具，支援原生磁碟偵測與過濾還原 |
 | [**darrylmorley/whatcable**](https://github.com/darrylmorley/whatcable) | ✅ 是 | macOS 狀態列小工具，插上 USB-C 即時顯示該線材真實傳輸速率與充電規格 |
 | [**timothycrosley/streamdeck-ui**](https://github.com/timothycrosley/streamdeck-ui) | ✅ 是 | Linux 系統相容之 Elgato Stream Deck 控制軟體 |
 | [**tjsky/logi-options-plus-mini**](https://github.com/tjsky/logi-options-plus-mini) | ✅ 是 | 輕量化羅技 Logi Options+ 背景自訂按鍵對應工具 |
@@ -390,6 +399,7 @@
 | [**bashalarmistalt/decimen-optical-transfer**](https://github.com/bashalarmistalt/decimen-optical-transfer) | ✅ 是 | 光學資料安全單向傳輸與驗證工具 |
 | [**LobsterTrap/tank-os**](https://github.com/LobsterTrap/tank-os) | ✅ 是 | 輕量嵌入式作業系統概念原型 |
 | [**wdzeng/shopee-coins-bot**](https://github.com/wdzeng/shopee-coins-bot) | ✅ 是 | 台灣蝦皮每日簽到與領取蝦幣自動化機器人 |
+| [**nexonic-technologies/nexonic-download-manager**](https://github.com/nexonic-technologies/nexonic-download-manager) | ✅ 是 | 跨平台開源下載管理器（支援 256 連線、續傳、排程、BT 與社群影音一鍵下載） |
 
 [⬆ 回到目錄導覽](#toc)
 

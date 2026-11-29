@@ -87,6 +87,90 @@ def check_has_code(repo_name, repo_data):
     return "❌ 否"
 
 
+REPO_ZH_DESCRIPTIONS = {
+    'VaderChen/AppleJuice': 'Apple Silicon Mac 原生 Windows 相容層與啟動器，靜態連結 AppleJuiceKernel 執行 x86/x64 程式並將 Windows API 映射至 macOS 與 Metal',
+    'VivaLaVent/ps5-bazzite-deck': '將 PS5 改造成 Steam 主機：搭載 Bazzite 與 Steam 遊戲模式並支援一鍵更新',
+    'EstebanPdN/zelda-tmc-3ds': '基於 Project Picori 開發的《薩爾達傳說：縮小帽》Nintendo 3DS 原生移植版',
+    'Eglantine-Community/Eglantine': '支援 Windows、Linux 與 macOS 的實驗性 Switch 2 模擬器',
+    'phforner0/Xendroid-Plus': 'Xendroid 強化分支，推進 Android 平台的 Xbox 360 模擬效能、遊戲相容性與影音表現',
+    'EstebanPdN/starwing-3ds': '基於 Starfox Enhanced 的 SNES《星際火狐》Nintendo 3DS 雙螢幕移植版',
+    'EstebanPdN/zelda-alttp-3ds': '基於 zelda3 的《薩爾達傳說：眾神的三角神力》Nintendo 3DS 雙螢幕移植版',
+    'abduzeedo/mapc-engine': 'MaPC 的開源遊戲執行核心：整合 Wine 引擎、圖形後端、商店串接與 mapc CLI',
+    'nachoverdon/Dolphin-MMJR2': 'Dolphin MMJR2（GameCube / Wii 模擬器 Android 效能優化分支）',
+    'Sanster/IOPaint': '由先進 AI 模型驅動的圖片修補工具，可移除照片中的多餘物件、瑕疵或路人（支援 Stable Diffusion 重繪）',
+    'wesbos/3d-model-anything': '利用 iPhone LiDAR 與照片拍攝重建可編輯的 Three.js 3D 房間模型並在瀏覽器中瀏覽',
+    'ValveSoftware/Proton': 'Valve 官方基於 Wine 與各組件打造的 Steam Play Windows 遊戲相容層',
+    'eugeniosegala/MAKO': '基於 Vulkan 的新一代 Linux 遊戲圖形層，為 Steam Deck 與桌面 Linux 帶來補幀與畫質縮放',
+    'kuscholar/iDeck': '將 Steam Big Picture 大螢幕遊戲體驗帶到 iOS 裝置',
+    'fxgl/steamac': '在 Apple Silicon Mac 上透過輕量虛擬機（libkrun + Venus + MoltenVK）執行 Valve 官方 ARM64 SteamOS',
+    'KytyPS5/KytyPS5': '支援 Windows、Linux 與 macOS 的 PlayStation 5 轉譯相容層',
+    'tarek369/KytyPS5-Android': 'KytyPS5 Android 移植版：透過 FEXCore JIT 與 Mesa Turnip/Adreno 在 Android ARM64 執行 PS5 遊戲',
+    'erickmendes22/KytyPS5Plus-Android': 'KytyPS5 Android 強化移植版：透過 FEXCore JIT 與 Mesa Turnip/Adreno 在 Android ARM64 執行 PS5 遊戲',
+    'boykopovar/AnyPS5': '將 PS5 執行檔自動移植至 Linux 與 Windows 的工具',
+    'playportdev/playport': '在未越獄的 iPhone 上本機執行 64 位元與 32 位元 Windows 遊戲（免串流、免雲端）',
+    'HeyOkay/HaloBattery': '在 Windows 系統匣即時顯示滑鼠、鍵盤、耳機、手把與智慧裝置的電池電量',
+    'distilledorion-sketch/Initial-D-Arcade-Stage-3-Reimagined': '以 Unity 重製的《頭文字D Arcade Stage 3》粉絲專案，支援原生玩法、線上對戰與排行榜重播',
+    'Derrors/iphone-control': '從 Linux 透過 USB 控制實體 iPhone（免 Mac 與付費開發者帳號）並暴露為 AI 代理 MCP 工具',
+    'openabdev/openab-computer': 'OpenAB Computer：透過 MCP 將 Mac 或 Linux 桌面操作能力開放給 AI 代理',
+    'isair/jarvis': '100% 私密本地化的桌面 AI 助理，支援無限 MCP 工具、自我學習記憶與本地語音聽寫（跨平台免費 Wispr Flow 替代品）',
+    'mjmirza/app-store-compliance': 'App Store 與 Google Play 送審合規檢查手冊與 AI 技能，涵蓋 128 種退件模式與隱私清單驗證',
+    'EL4CTEO/fast-anything': '免整個重寫成 Rust：先剖析程式效能瓶頸，只用 AI 代理將最慢的 5% 熱點函式改寫並驗證行為一致',
+    'INK-Q/agy-fast': 'Google Antigravity 無侵入式 MCP 加速外掛，大幅減少 LLM 往返輪次、Token 消耗與上傳流量',
+    'FoundationAgents/MetaGPT': 'MetaGPT 多代理協作框架：以標準作業流程驅動 AI 軟體團隊開發',
+    'lobehub/lobehub': 'LobeHub 超級代理協作平台：將可自主完成任務並持續進化的 AI 代理加入團隊日常對話',
+    'AndrianLeah/ai-remove-lightcraft': '整合於 LightCraft 與 Chrome 的本地 AI 照片修補工具，移除物件、路人與反光',
+    'ruvnet/ruflo': 'Ruflo 代理編排框架：部署多角色協作群集（Swarm）、協調自主工作流並原生整合 Claude Code / Codex',
+    'rtk-ai/rtk': '單一執行檔 Rust CLI 代理工具，可替常見開發指令減少 60–90% 的 LLM Token 消耗',
+    'HKUDS/nanobot': '輕量級開源個人 AI 代理框架',
+    'nightly-labs/openbot': '本地優先的桌面 AI 隊友工作區，支援 Codex、Claude 與 Grok 搭配跨平台行動遠端控制',
+    'WealthyV/openchatx-mcp': '將 ChatGPT 變成可操作電腦、呼叫本地工具與連結外部知識庫的本地代理執行環境',
+    'HKUDS/CLI-Anything': 'CLI-Anything：讓所有專業軟體都能變成 AI 代理原生可用的命令列工具',
+    'TauricResearch/TradingAgents': 'TradingAgents：面向金融研究的多代理協作交易分析框架',
+    'morluto/rea': '透過 AI 代理從應用程式行為一路逆向工程至原生二進位檔',
+    'mastercook777/Heimdall-AYN-Thor-Assistant': '專為 AYN Thor 雙螢幕掌機打造的開源下螢幕智慧助理',
+    'anthropics/claude-code': 'Anthropic 官方終端機 AI 寫程式代理工具，能理解程式碼庫並透過自然語言加速開發',
+    'Tencent/WeKnora': '騰訊開源 LLM 知識庫平台：將原始文件轉為可查詢的 RAG、知識圖譜與自主代理',
+    'rohitg00/ai-engineering-from-scratch': '從零學習、實作並部署 AI 工程的完整開源教材',
+    'alibaba/open-code-review': '阿里巴巴開源混合架構 AI 程式碼審查工具，結合確定性管線與 LLM 代理進行精準逐行審查',
+    'stablyai/orca': '使用既有訂閱（如 Claude Code、Grok、Agy、Codex）在桌面、手機與遠端執行機器人艦隊',
+    'dickwu/apple-design-skill': '基於 Apple 人機介面指南（HIG）的跨平台 UI/UX 設計審查技能',
+    'simular-ai/Agent-S': 'Agent S：開源的電腦桌面操作（Computer Use）代理框架',
+    'CoplayDev/unity-mcp': 'Unity MCP 橋接器，讓 AI 助理直接在 Unity 編輯器管理資源、控制場景與編輯腳本',
+    'gptme/gptme': '在終端機運作的本地 AI 代理，配備終端、寫程式與瀏覽網頁工具以建立持久自主代理',
+    'mvanhorn/cli-printing-press': '專為 AI 代理設計的 CLI 生成與 API 探索工具，支援 SQLite 同步與離線搜尋',
+    'IvanMurzak/Unity-MCP': '專為 Unity 引擎打造的 AI 技能、MCP 工具與 CLI，一行程式碼即可將 C# 方法轉為工具',
+    'vectorize-io/hindsight': 'Hindsight：具備自我學習能力的 AI 代理長期記憶系統',
+    'iFurySt/open-browser-use': '平台中立的 AI 瀏覽器自動化工具，提供 CLI 與多語言 SDK 直接操作真實 Chrome 分頁',
+    'OpenHands/OpenHands': 'OpenHands：AI 驅動的自動化軟體開發代理平台',
+    'pardnchiu/Agenvoy': 'Go 語言開發的本地 24/7 AI 代理執行框架，支援自動建置工具、MCP 與 Ollama',
+    'StayLameBro/backburner': '透過 USB-C 讓 iPhone 協助 Mac 跑 27B 模型，提升長提示詞讀取速度與上下文容量',
+    'cloudflare/security-audit-skill': '用於多階段程式碼安全稽核的編碼代理技能，產出可獨立驗證的機器可讀結果',
+    'multica-ai/andrej-karpathy-skills': '基於 Andrej Karpathy 對 LLM 寫程式常見失誤觀察所整理的 CLAUDE.md 行為準則',
+    'xingkongliang/skills-manager': '輕量桌面應用程式，跨 50+ AI 開發工具統一管理、同步與整理 Agent Skills',
+    'typesafe-ai/skills': '用於搭配 TypeSafe System One API 開發的 Agent Skills 集合',
+    'kerpopule/hermes-jev-skills': '提供 Hermes、Claude Code 與 Codex 使用的模型路由、記憶壓縮與瀏覽器操作技能',
+    'btsouth/omakade': '為 Omarchy 打造的簡潔本地優先遊戲庫介面',
+    'hiyouga/LlamaFactory': '高效率微調超過 100 種大型語言模型與視覺語言模型的統一框架',
+    'john-rocky/lama-cleaner-iOS': 'LaMa Cleaner AI 圖片修補工具的 iPhone / iPad 版本',
+    'wudijimao/Inpaint-iOS': '支援 CoreML 的開源圖片修補 App，可在 iPhone、iPad 與 Apple Silicon Mac 離線去物件',
+    'Arthur-Ficial/apfel': '直接呼叫 macOS 內建 Apple Intelligence 的免費本地 AI 工具（含 CLI、OpenAI 相容伺服器與對話模式）',
+    'jasoncheng7115/jt-ipam': '自託管 IP 位址管理系統（IPAM），深度整合 DNS、LibreNMS、OPNsense、Proxmox VE 與本地 LLM',
+    'andrew-waters/orchard': '專為 Apple Containers 與 (o)MLX 沙盒打造的原生 Swift 圖形介面，作為 Docker Desktop 替代品',
+    'cactus-compute/cactus': '小於 50MB 的終端裝置代理、語音與視覺智慧引擎',
+    'yuhuan-dev/antigravity-usage-monitor': 'Google Antigravity 即時用量監控工具，追蹤 Token、上下文視窗、配額、TPS、TTFT 與子代理分析',
+    'sherlock-project/sherlock': '透過使用者名稱跨各大社群網站搜尋帳號蹤跡的開源工具',
+    'alibaba/zvec': '阿里巴巴開源的輕量級、高速同行程向量資料庫',
+    'exelban/stats': '常駐於 macOS 選單列的開源系統資源監控工具',
+    'awlevin/typesafe-computer-use': '低成本 macOS 桌面操作代理：結合螢幕 OCR 與 TypeSafe 模型分類自動點擊操作',
+    'gelenmedya/rustyfiles': 'Rust 開發的高速跨平台檔案管理器，支援分頁、雙欄、壓縮檔當資料夾與即時預覽',
+    'libracoder/kiri': '支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案',
+    'builtbybel/Bloatynosy': 'Windows 系統精簡與多餘預載移除工具',
+    'Gathin23/cleanyourtv': '透過 Wi-Fi 精簡 Android / Google TV 預載程式，打造類 Apple TV 簡潔首頁',
+    'opennookorg/betterwispr': 'macOS 開源本地優先語音聽寫 App，支援 Whisper、Parakeet 與 Apple 語音（離線隱私替代 Wispr Flow）',
+    'awesome-selfhosted/awesome-selfhosted': '可自行架設於私有伺服器的免費開源網路服務與網頁應用大全',
+    'nexonic-technologies/nexonic-download-manager': '跨平台開源下載管理器（支援 256 連線、續傳、排程、BT 與社群影音一鍵下載）',
+}
+
 # 分類對照、專案自訂說明與豐富關鍵字庫
 CATEGORY_DEFINITIONS = [
     {
@@ -174,6 +258,7 @@ CATEGORY_DEFINITIONS = [
                     "texture", "cheats", "hd-texture", "60fps", "governor", "sysfs"
                 ],
                 "repos": {
+                    'lonewolf0622/HelixSR': '讓舊顯示卡與 Steam Deck 透過一般 GPU Compute Shader 執行 DLSS 與 FSR 4 超解析及補幀',
                     "keiretrogaming/pulse": "Android 掌機 CPU/GPU 頻率調節工具（免 Root / PServer 調校）",
                     "stormpanda/megingiard": "Android 掌機效能與驅動增強輔助模組",
                     "magiobus/thortranslate": "AYN Thor 掌機專用螢幕即時 OCR 翻譯與解說工具",
@@ -387,6 +472,10 @@ CATEGORY_DEFINITIONS = [
                     "hfs", "shopee", "bark", "notification", "obtainium", "font", "clipboard", "widget"
                 ],
                 "repos": {
+                    'flameshot-org/flameshot': '簡潔強大的跨平台開源螢幕截圖與標註軟體',
+                    'we-promise/sure': '開源個人財務管理與資產追蹤應用（支援自託管與 MCP／API 整合）',
+                    'FortoGraphy/prism-download-manager': '免費開源跨平台 IDM 替代方案（最高 32 連線、影音／MP3／BT 下載與斷點續傳）',
+                    'sudo-py-dev/reclaim': 'Rust 開發的桌面檔案救援工具，支援原生磁碟偵測與過濾還原',
                     "darrylmorley/whatcable": "macOS 狀態列小工具，插上 USB-C 即時顯示該線材真實傳輸速率與充電規格",
                     "timothycrosley/streamdeck-ui": "Linux 系統相容之 Elgato Stream Deck 控制軟體",
                     "tjsky/logi-options-plus-mini": "輕量化羅技 Logi Options+ 背景自訂按鍵對應工具",
@@ -569,7 +658,7 @@ def categorize_repos(repos):
                 if cat_data["id"] == target_cat_id:
                     for subcat_data in cat_data["subcategories"]:
                         if subcat_data["id"] == target_subcat_id:
-                            desc = r.get("description") or "暫無描述"
+                            desc = REPO_ZH_DESCRIPTIONS.get(r["full_name"]) or r.get("description") or "暫無描述"
                             custom_url = REPO_CUSTOM_URLS.get(r["full_name"]) or r["html_url"]
                             subcat_data["repos"].append({
                                 "full_name": r["full_name"],
