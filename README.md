@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-232-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-30-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-235-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-29-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -26,14 +26,14 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(3)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (89)
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (90)
 - [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(44)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(15)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(16)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(17)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (30)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(11)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (32)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(13)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(17)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(2)`
 
@@ -50,7 +50,7 @@
 | [**yangyws/azahar-zh**](https://github.com/yangyws/azahar-zh/tree/main-zh) | ✅ 是 | 基於 Citra 之新世代 3DS 掌機模擬器，支援掌機獨立共存與繁體中文（繁體中文版） |
 | [**yangyws/pulse-zh**](https://github.com/yangyws/pulse-zh/tree/main-zh) | ✅ 是 | Android 掌機免 Root CPU/GPU 頻率調校工具，支援掌機獨立共存（繁體中文版） |
 | [**yangyws/Cemu-zh**](https://github.com/yangyws/Cemu-zh/tree/main-zh) | ✅ 是 | Wii U 模擬器 Android 移植版，支援掌機獨立共存與 100% 繁體中文（繁體中文版） |
-| [**yangyws/PPSSPP-Duo-zh**](https://github.com/yangyws/PPSSPP-Duo-zh) | ❌ 否 | PPSSPP 雙螢幕 PSP 模擬器，支援掌機獨立共存與繁體中文（繁體中文版） |
+| [**yangyws/PPSSPP-Duo-zh**](https://github.com/yangyws/PPSSPP-Duo-zh) | ✅ 是 | PPSSPP 雙螢幕 PSP 模擬器，支援掌機獨立共存與繁體中文（繁體中文版） |
 | [**yangyws/Heimdall-zh**](https://github.com/yangyws/Heimdall-zh) | ❌ 否 | AYN Thor 雙螢幕掌機開源下螢幕助理，支援掌機獨立共存與繁體中文（繁體中文版） |
 
 [⬆ 回到目錄導覽](#toc)
@@ -322,6 +322,7 @@
 | [**Mininglamp-AI/Mano-P**](https://github.com/Mininglamp-AI/Mano-P) | ✅ 是 | 開源邊緣裝置視覺-語言-動作 (GUI-VLA) 操控模型 |
 | [**Edge0-AI/Edge0**](https://github.com/Edge0-AI/Edge0) | ✅ 是 | 邊緣端 AI 自動化與推論架構專案 |
 | [**ornith-ai/Ornith-1**](https://github.com/ornith-ai/Ornith-1) | ✅ 是 | 輕量化多模態邊緣推論模型專案 |
+| [**blakeblackshear/frigate**](https://github.com/blakeblackshear/frigate) | ✅ 是 | NVR with realtime local object detection for IP cameras |
 | [**btsouth/omakade**](https://github.com/btsouth/omakade) | ✅ 是 | 為 Omarchy 打造的簡潔本地優先遊戲庫介面 |
 | [**hiyouga/LlamaFactory**](https://github.com/hiyouga/LlamaFactory) | ✅ 是 | 高效率微調超過 100 種大型語言模型與視覺語言模型的統一框架 |
 | [**john-rocky/lama-cleaner-iOS**](https://github.com/john-rocky/lama-cleaner-iOS) | ✅ 是 | LaMa Cleaner AI 圖片修補工具的 iPhone / iPad 版本 |
@@ -371,6 +372,8 @@
 | [**AdventDevInc/kudu**](https://github.com/AdventDevInc/kudu) | ✅ 是 | 跨平台 (Win/Mac/Linux) 開源垃圾清理、快取掃描與安全管理工具 |
 | [**builtbybel/FluentTweaker**](https://github.com/builtbybel/FluentTweaker) | ✅ 是 | 微軟風格 Fluent 介面之 Windows 深度調校輔助工具 |
 | [**apple/container**](https://github.com/apple/container) | ✅ 是 | Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具 |
+| [**iliyami/MacSai**](https://github.com/iliyami/MacSai) | ✅ 是 | Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner. A free, Apple-notarized alternative to CleanMyMac, built with Swift 6 and SwiftUI. |
+| [**alchaplinsky/osoji**](https://github.com/alchaplinsky/osoji) | ✅ 是 | A fast, beautiful disk space analyzer that helps you clean up safely. |
 | [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles) | ✅ 是 | Rust 開發的高速跨平台檔案管理器，支援分頁、雙欄、壓縮檔當資料夾與即時預覽 |
 | [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | 支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案 |
 | [**builtbybel/Bloatynosy**](https://github.com/builtbybel/Bloatynosy) | ✅ 是 | Windows 系統精簡與多餘預載移除工具 |
