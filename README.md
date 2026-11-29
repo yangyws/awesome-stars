@@ -12,7 +12,7 @@
 <a id="toc"></a>
 ## 📑 目錄導覽 (點擊可直接跳轉)
 
-### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (5)
+### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (8)
 
 ### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (79)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(16)`
@@ -50,6 +50,9 @@
 | [**yangyws/azahar-zh**](https://github.com/yangyws/azahar-zh/tree/main-zh) | ✅ 是 | 基於 Citra 之新世代 3DS 掌機模擬器，支援掌機獨立共存與繁體中文（繁體中文版） |
 | [**yangyws/pulse-zh**](https://github.com/yangyws/pulse-zh/tree/main-zh) | ✅ 是 | Android 掌機免 Root CPU/GPU 頻率調校工具，支援掌機獨立共存（繁體中文版） |
 | [**yangyws/Cemu-zh**](https://github.com/yangyws/Cemu-zh/tree/main-zh) | ✅ 是 | Wii U 模擬器 Android 移植版，支援掌機獨立共存與 100% 繁體中文（繁體中文版） |
+| [**yangyws/PPSSPP-Duo-zh**](https://github.com/yangyws/PPSSPP-Duo-zh) | ❌ 否 | PPSSPP 雙螢幕 PSP 模擬器，支援掌機獨立共存與繁體中文（繁體中文版） |
+| [**yangyws/Heimdall-zh**](https://github.com/yangyws/Heimdall-zh) | ❌ 否 | AYN Thor 雙螢幕掌機開源下螢幕助理，支援掌機獨立共存與繁體中文（繁體中文版） |
+| [**yangyws/better-dual-screen-assistant-zh**](https://github.com/yangyws/better-dual-screen-assistant-zh) | ✅ 是 | Android 雙螢幕掌機輔助工具（Better Dual Screen Assistant），支援掌機獨立共存與繁體中文（繁體中文版） |
 
 [⬆ 回到目錄導覽](#toc)
 
