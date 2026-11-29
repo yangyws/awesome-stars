@@ -193,8 +193,7 @@ CATEGORY_DEFINITIONS = [
                     "yangyws/pulse-zh": "Android 掌機免 Root CPU/GPU 頻率調校工具，支援掌機獨立共存（繁體中文版）",
                     "yangyws/Cemu-zh": "Wii U 模擬器 Android 移植版，支援掌機獨立共存與 100% 繁體中文（繁體中文版）",
                     "yangyws/PPSSPP-Duo-zh": "PPSSPP 雙螢幕 PSP 模擬器，支援掌機獨立共存與繁體中文（繁體中文版）",
-                    "yangyws/Heimdall-zh": "AYN Thor 雙螢幕掌機開源下螢幕助理，支援掌機獨立共存與繁體中文（繁體中文版）",
-                    "yangyws/better-dual-screen-assistant-zh": "Android 雙螢幕掌機輔助工具（Better Dual Screen Assistant），支援掌機獨立共存與繁體中文（繁體中文版）"
+                    "yangyws/Heimdall-zh": "AYN Thor 雙螢幕掌機開源下螢幕助理，支援掌機獨立共存與繁體中文（繁體中文版）"
                 }
             }
         ]

@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
 [![Stars Count](https://img.shields.io/badge/Total%20Stars-232-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-29-green?style=for-the-badge)](https://github.com/yangyws)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-30-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -12,7 +12,7 @@
 <a id="toc"></a>
 ## 📑 目錄導覽 (點擊可直接跳轉)
 
-### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (8)
+### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
 ### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (79)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(16)`
@@ -52,7 +52,6 @@
 | [**yangyws/Cemu-zh**](https://github.com/yangyws/Cemu-zh/tree/main-zh) | ✅ 是 | Wii U 模擬器 Android 移植版，支援掌機獨立共存與 100% 繁體中文（繁體中文版） |
 | [**yangyws/PPSSPP-Duo-zh**](https://github.com/yangyws/PPSSPP-Duo-zh) | ❌ 否 | PPSSPP 雙螢幕 PSP 模擬器，支援掌機獨立共存與繁體中文（繁體中文版） |
 | [**yangyws/Heimdall-zh**](https://github.com/yangyws/Heimdall-zh) | ❌ 否 | AYN Thor 雙螢幕掌機開源下螢幕助理，支援掌機獨立共存與繁體中文（繁體中文版） |
-| [**yangyws/better-dual-screen-assistant-zh**](https://github.com/yangyws/better-dual-screen-assistant-zh) | ✅ 是 | Android 雙螢幕掌機輔助工具（Better Dual Screen Assistant），支援掌機獨立共存與繁體中文（繁體中文版） |
 
 [⬆ 回到目錄導覽](#toc)
 
