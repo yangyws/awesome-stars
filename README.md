@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-236-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-01-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-237-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-02-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -32,8 +32,8 @@
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(17)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (32)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(13)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (33)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(14)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(17)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(2)`
 
@@ -279,7 +279,7 @@
 | [**gptme/gptme**](https://github.com/gptme/gptme) | ✅ 是 | 在終端機運作的本地 AI 代理，配備終端、寫程式與瀏覽網頁工具以建立持久自主代理 |
 | [**mvanhorn/cli-printing-press**](https://github.com/mvanhorn/cli-printing-press) | ✅ 是 | 專為 AI 代理設計的 CLI 生成與 API 探索工具，支援 SQLite 同步與離線搜尋 |
 | [**IvanMurzak/Unity-MCP**](https://github.com/IvanMurzak/Unity-MCP) | ✅ 是 | 專為 Unity 引擎打造的 AI 技能、MCP 工具與 CLI，一行程式碼即可將 C# 方法轉為工具 |
-| [**vectorize-io/hindsight**](https://github.com/vectorize-io/hindsight) | ✅ 是 | Hindsight：具備自我學習能力的 AI 代理長期記憶系統 |
+| [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) | ✅ 是 | Hindsight: Agent Memory That Learns |
 | [**iFurySt/open-browser-use**](https://github.com/iFurySt/open-browser-use) | ✅ 是 | 平台中立的 AI 瀏覽器自動化工具，提供 CLI 與多語言 SDK 直接操作真實 Chrome 分頁 |
 | [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | ✅ 是 | OpenHands：AI 驅動的自動化軟體開發代理平台 |
 | [**pardnchiu/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ✅ 是 | Go 語言開發的本地 24/7 AI 代理執行框架，支援自動建置工具、MCP 與 Ollama |
@@ -372,6 +372,7 @@
 | [**AdventDevInc/kudu**](https://github.com/AdventDevInc/kudu) | ✅ 是 | 跨平台 (Win/Mac/Linux) 開源垃圾清理、快取掃描與安全管理工具 |
 | [**builtbybel/FluentTweaker**](https://github.com/builtbybel/FluentTweaker) | ✅ 是 | 微軟風格 Fluent 介面之 Windows 深度調校輔助工具 |
 | [**apple/container**](https://github.com/apple/container) | ✅ 是 | Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具 |
+| [**wesmar/wsa-next**](https://github.com/wesmar/wsa-next) | ✅ 是 | WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Google Play. One-click C++23 installer and updater, Bluetooth, Windows Hello as fingerprint, SIM, SMS and MMS from the PC's modem, root confirmed by Windows Hello (no Magisk), ARM64 apps via ndk_translation. Free, open source (MIT), signed releases. |
 | [**iliyami/MacSai**](https://github.com/iliyami/MacSai) | ✅ 是 | Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner. A free, Apple-notarized alternative to CleanMyMac, built with Swift 6 and SwiftUI. |
 | [**alchaplinsky/osoji**](https://github.com/alchaplinsky/osoji) | ✅ 是 | A fast, beautiful disk space analyzer that helps you clean up safely. |
 | [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles) | ✅ 是 | Rust 開發的高速跨平台檔案管理器，支援分頁、雙欄、壓縮檔當資料夾與即時預覽 |
