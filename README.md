@@ -51,7 +51,7 @@
 | [**yangyws/pulse-zh**](https://github.com/yangyws/pulse-zh/tree/main-zh) | ✅ 是 | Android 掌機免 Root CPU/GPU 頻率調校工具，支援掌機獨立共存（繁體中文版） |
 | [**yangyws/Cemu-zh**](https://github.com/yangyws/Cemu-zh/tree/main-zh) | ✅ 是 | Wii U 模擬器 Android 移植版，支援掌機獨立共存與 100% 繁體中文（繁體中文版） |
 | [**yangyws/PPSSPP-Duo-zh**](https://github.com/yangyws/PPSSPP-Duo-zh) | ✅ 是 | PPSSPP 雙螢幕 PSP 模擬器，支援掌機獨立共存與繁體中文（繁體中文版） |
-| [**yangyws/Heimdall-zh**](https://github.com/yangyws/Heimdall-zh) | ✅ 是 | AYN Thor 雙螢幕掌機開源下螢幕助理，支援掌機獨立共存與繁體中文（繁體中文版） |
+| [**yangyws/Heimdall-zh**](https://github.com/yangyws/Heimdall-zh) | ❌ 否 | AYN Thor 雙螢幕掌機開源下螢幕助理，支援掌機獨立共存與繁體中文（繁體中文版） |
 
 [⬆ 回到目錄導覽](#toc)
 
