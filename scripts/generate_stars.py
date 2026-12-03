@@ -169,6 +169,17 @@ REPO_ZH_DESCRIPTIONS = {
     'opennookorg/betterwispr': 'macOS 開源本地優先語音聽寫 App，支援 Whisper、Parakeet 與 Apple 語音（離線隱私替代 Wispr Flow）',
     'awesome-selfhosted/awesome-selfhosted': '可自行架設於私有伺服器的免費開源網路服務與網頁應用大全',
     'nexonic-technologies/nexonic-download-manager': '跨平台開源下載管理器（支援 256 連線、續傳、排程、BT 與社群影音一鍵下載）',
+    'Hao0321/Editkin': 'Editkin 社群開源版：本地優先的 AI 影片剪輯器，支援時間軸編輯與結構化 AI 指令',
+    'biolend83/tubehaus': '重視隱私的 YouTube 替代客戶端：支援 Docker 自託管網頁版與跨平台原生 App，免 Google 帳號、零追蹤',
+    'subhra74/xdm': 'Xtreme Download Manager：高速穩定的跨平台開源下載加速器與影音擷取工具',
+    'EL4CTEO/blender-skills': '專為 Claude Code、Codex、Gemini CLI 與 Cursor 打造的 Blender 5.3 專業 3D 工作流 Agent Skills',
+    'wrong-nebula/forma': 'Forma：1.2 MB 純 Rust 重寫的無頭 Blender 3D B-rep 建模引擎、CLI 與 AI 代理 MCP 伺服器',
+    'mikelgmh/BunDeck': 'BunDeck：以 TypeScript 開發的 Elgato Stream Deck 開源替代方案',
+    'wesmar/wsa-next': 'WSA-Next：支援 Windows 11 的 Android 15 子系統（內建 Google Play、藍牙、Windows Hello 指紋與一鍵安裝）',
+    'resemble-ai/chatterbox': 'Resemble AI 開源的頂尖語音合成（SoTA TTS）模型',
+    'blakeblackshear/frigate': 'Frigate：結合即時本地物件辨識（AI）的開源網路錄影機（NVR）系統',
+    'iliyami/MacSai': 'Mac Sai：Swift 6 與 SwiftUI 打造的開源 macOS 清理、系統最佳化與惡意軟體掃描工具（CleanMyMac 免費替代品）',
+    'alchaplinsky/osoji': 'Osoji：Rust 開發的高速、精緻磁碟空間分析與安全清理工具',
 }
 
 # 分類對照、專案自訂說明與豐富關鍵字庫
@@ -423,7 +434,8 @@ CATEGORY_DEFINITIONS = [
                     "cactus-compute/needle": "專為微型裝置打造的 2-bit (8-29MB) 超輕量自動化基礎模型",
                     "Mininglamp-AI/Mano-P": "開源邊緣裝置視覺-語言-動作 (GUI-VLA) 操控模型",
                     "Edge0-AI/Edge0": "邊緣端 AI 自動化與推論架構專案",
-                    "ornith-ai/Ornith-1": "輕量化多模態邊緣推論模型專案"
+                    "ornith-ai/Ornith-1": "輕量化多模態邊緣推論模型專案",
+                    "resemble-ai/chatterbox": "Resemble AI 開源的頂尖語音合成（SoTA TTS）模型"
                 }
             },
             {
@@ -489,7 +501,8 @@ CATEGORY_DEFINITIONS = [
                     "ButTaiwan/bpmfvs": "台灣注音符號字型字形變體規格 (Bopomofo IVS)",
                     "bashalarmistalt/decimen-optical-transfer": "光學資料安全單向傳輸與驗證工具",
                     "LobsterTrap/tank-os": "輕量嵌入式作業系統概念原型",
-                    "wdzeng/shopee-coins-bot": "台灣蝦皮每日簽到與領取蝦幣自動化機器人"
+                    "wdzeng/shopee-coins-bot": "台灣蝦皮每日簽到與領取蝦幣自動化機器人",
+                    "subhra74/xdm": "Xtreme Download Manager：高速穩定的跨平台開源下載加速器與影音擷取工具"
                 }
             },
             {
