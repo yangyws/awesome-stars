@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-245-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-04-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-254-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-05-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -26,16 +26,16 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(3)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (94)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(46)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (97)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(49)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(15)`
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(19)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (36)
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (37)
 - [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(15)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(19)`
-- [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(2)`
+- [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(3)`
 
 ---
 
@@ -173,7 +173,7 @@
 | [**OpenStickCommunity/GP2040-CE**](https://github.com/OpenStickCommunity/GP2040-CE) | ✅ 是 | 基於 RP2040 的開源多平台低延遲搖桿/格鬥手把韌體 |
 | [**sezanzeb/input-remapper**](https://github.com/sezanzeb/input-remapper) | ✅ 是 | Linux / 掌機裝置按鍵映射與巨集客製化工具 |
 | [**SplitScreen-Me/splitscreenme-nucleus**](https://github.com/SplitScreen-Me/splitscreenme-nucleus) | ✅ 是 | Nucleus Co-op 本地多人分割螢幕同樂多開管理工具 |
-| [**Hidotu-Labs/AvoryOS**](https://github.com/Hidotu-Labs/AvoryOS) | ✅ 是 | 64 bit Open source Hobby Operating system https://discord.gg/2kdRMbjTfu |
+| [**Hidotu-Labs/AvoryOS**](https://github.com/Hidotu-Labs/AvoryOS) | ✅ 是 | 64 bit Open source Operating System that is compatible with linux ABI https://discord.gg/2kdRMbjTfu |
 | [**DM74164/TaskbarPopup**](https://github.com/DM74164/TaskbarPopup) | ✅ 是 | Windows 10/11即用即走式任务栏：窗口最大化时自动藏起任务栏并铺满屏幕，使用按键快捷呼出迷你任务栏。Windows 10/11 Use-and-Go Taskbar: auto-hides and lets the window fill the screen whenever it's maximized; a hotkey instantly summons a mini taskbar. |
 | [**playportdev/playport**](https://github.com/playportdev/playport) | ✅ 是 | 在未越獄的 iPhone 上本機執行 64 位元與 32 位元 Windows 遊戲（免串流、免雲端） |
 | [**HeyOkay/HaloBattery**](https://github.com/HeyOkay/HaloBattery) | ✅ 是 | 在 Windows 系統匣即時顯示滑鼠、鍵盤、耳機、手把與智慧裝置的電池電量 |
@@ -249,6 +249,9 @@
 | [**onyx-dot-app/onyx**](https://github.com/onyx-dot-app/onyx) | ✅ 是 | 企業級開源 AI 知識庫檢索與多模型對話平台 (原 Danswer) |
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ❌ 否 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | ✅ 是 | Open-source Grok Bot alternative with a virtual machine that bots can use |
+| [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ✅ 是 | Chrome DevTools for coding agents |
+| [**WeftCut/WeftCut**](https://github.com/WeftCut/WeftCut) | ✅ 是 | Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client. |
 | [**EL4CTEO/blender-skills**](https://github.com/EL4CTEO/blender-skills) | ✅ 是 | 專為 Claude Code、Codex、Gemini CLI 與 Cursor 打造的 Blender 5.3 專業 3D 工作流 Agent Skills |
 | [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | ✅ 是 | Forma：1.2 MB 純 Rust 重寫的無頭 Blender 3D B-rep 建模引擎、CLI 與 AI 代理 MCP 伺服器 |
 | [**Derrors/iphone-control**](https://github.com/Derrors/iphone-control) | ✅ 是 | 從 Linux 透過 USB 控制實體 iPhone（免 Mac 與付費開發者帳號）並暴露為 AI 代理 MCP 工具 |
@@ -424,6 +427,7 @@
 | :--- | :---: | :--- |
 | [**arendst/Tasmota**](https://github.com/arendst/Tasmota) | ✅ 是 | 經典 ESP8266 與 ESP32 開源物聯網替代韌體 (支援 MQTT/Home Assistant) |
 | [**espressif/esptool**](https://github.com/espressif/esptool) | ✅ 是 | 樂鑫官方 ESP8266 / ESP32 晶片序列埠燒錄與韌體管理工具 |
+| [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | ✅ 是 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
 
 [⬆ 回到目錄導覽](#toc)
 
