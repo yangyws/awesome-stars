@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-254-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-05-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-256-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-06-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,11 +14,11 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (80)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (82)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(16)`
-- [開源模擬器專案 (Emulators)](#emulators) `(20)`
+- [開源模擬器專案 (Emulators)](#emulators) `(21)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(21)`
-- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(13)`
+- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(14)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
 
 ### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (18)
@@ -26,14 +26,14 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(3)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (97)
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (98)
 - [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(49)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(15)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(19)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(20)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (37)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(15)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (36)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(14)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(19)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(3)`
 
@@ -102,6 +102,7 @@
 | [**ARMSX2/ARMSX2**](https://github.com/ARMSX2/ARMSX2) | ✅ 是 | PlayStation 2 模擬器 ARM64 Android 移植專案 |
 | [**ARMSX2/ARMSX3**](https://github.com/ARMSX2/ARMSX3) | ✅ 是 | RPCS3 (PS3 模擬器) 之 ARM64 Android 移植專案 |
 | [**rfandango/XenDroid**](https://github.com/rfandango/XenDroid) | ✅ 是 | XenDroid 模擬器相關核心與執行環境移植 |
+| [**wheresryan22/anatomy**](https://github.com/wheresryan22/anatomy) | ✅ 是 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
 | [**google-research/harness2**](https://github.com/google-research/harness2) | ✅ 是 | 暫無描述 |
 | [**Roberto-Nessy/OoT3D_Standalone_Free_Cam**](https://github.com/Roberto-Nessy/OoT3D_Standalone_Free_Cam) | ✅ 是 | 暫無描述 |
 | [**Eglantine-Community/Eglantine**](https://github.com/Eglantine-Community/Eglantine) | ✅ 是 | 支援 Windows、Linux 與 macOS 的實驗性 Switch 2 模擬器 |
@@ -152,6 +153,7 @@
 | [**brunodev85/winlator**](https://github.com/brunodev85/winlator) | ✅ 是 | 經典 Android 執行 Windows (x86_64) 應用程式與 PC 遊戲之轉譯容器 |
 | [**Producdevity/gamehub-lite**](https://github.com/Producdevity/gamehub-lite) | ✅ 是 | GameHub Lite 社群維護修改版，支援掌機遊戲啟動 |
 | [**The412Banner/BannerHub**](https://github.com/The412Banner/BannerHub) | ✅ 是 | GameHub ReVanced 增強版，擴展 GOG、Epic 支援與介面自訂 |
+| [**wesmar/wsa-next**](https://github.com/wesmar/wsa-next) | ✅ 是 | WSA-Next：支援 Windows 11 的 Android 15 子系統（內建 Google Play、藍牙、Windows Hello 指紋與一鍵安裝） |
 | [**ValveSoftware/Proton**](https://github.com/ValveSoftware/Proton) | ✅ 是 | Valve 官方基於 Wine 與各組件打造的 Steam Play Windows 遊戲相容層 |
 | [**eugeniosegala/MAKO**](https://github.com/eugeniosegala/MAKO) | ✅ 是 | 基於 Vulkan 的新一代 Linux 遊戲圖形層，為 Steam Deck 與桌面 Linux 帶來補幀與畫質縮放 |
 | [**kuscholar/iDeck**](https://github.com/kuscholar/iDeck) | ✅ 是 | 將 Steam Big Picture 大螢幕遊戲體驗帶到 iOS 裝置 |
@@ -329,6 +331,7 @@
 | [**Edge0-AI/Edge0**](https://github.com/Edge0-AI/Edge0) | ✅ 是 | 邊緣端 AI 自動化與推論架構專案 |
 | [**ornith-ai/Ornith-1**](https://github.com/ornith-ai/Ornith-1) | ✅ 是 | 輕量化多模態邊緣推論模型專案 |
 | [**resemble-ai/chatterbox**](https://github.com/resemble-ai/chatterbox) | ✅ 是 | Resemble AI 開源的頂尖語音合成（SoTA TTS）模型 |
+| [**jasontitus/loopedqwen**](https://github.com/jasontitus/loopedqwen) | ✅ 是 | Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff |
 | [**Hao0321/Editkin**](https://github.com/Hao0321/Editkin) | ✅ 是 | Editkin 社群開源版：本地優先的 AI 影片剪輯器，支援時間軸編輯與結構化 AI 指令 |
 | [**blakeblackshear/frigate**](https://github.com/blakeblackshear/frigate) | ✅ 是 | Frigate：結合即時本地物件辨識（AI）的開源網路錄影機（NVR）系統 |
 | [**btsouth/omakade**](https://github.com/btsouth/omakade) | ✅ 是 | 為 Omarchy 打造的簡潔本地優先遊戲庫介面 |
@@ -381,7 +384,6 @@
 | [**builtbybel/FluentTweaker**](https://github.com/builtbybel/FluentTweaker) | ✅ 是 | 微軟風格 Fluent 介面之 Windows 深度調校輔助工具 |
 | [**apple/container**](https://github.com/apple/container) | ✅ 是 | Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具 |
 | [**biolend83/tubehaus**](https://github.com/biolend83/tubehaus) | ✅ 是 | 重視隱私的 YouTube 替代客戶端：支援 Docker 自託管網頁版與跨平台原生 App，免 Google 帳號、零追蹤 |
-| [**wesmar/wsa-next**](https://github.com/wesmar/wsa-next) | ✅ 是 | WSA-Next：支援 Windows 11 的 Android 15 子系統（內建 Google Play、藍牙、Windows Hello 指紋與一鍵安裝） |
 | [**iliyami/MacSai**](https://github.com/iliyami/MacSai) | ✅ 是 | Mac Sai：Swift 6 與 SwiftUI 打造的開源 macOS 清理、系統最佳化與惡意軟體掃描工具（CleanMyMac 免費替代品） |
 | [**alchaplinsky/osoji**](https://github.com/alchaplinsky/osoji) | ✅ 是 | Osoji：Rust 開發的高速、精緻磁碟空間分析與安全清理工具 |
 | [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles) | ✅ 是 | Rust 開發的高速跨平台檔案管理器，支援分頁、雙欄、壓縮檔當資料夾與即時預覽 |
