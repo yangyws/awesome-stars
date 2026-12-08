@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-256-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-06-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-264-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-08-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,10 +14,10 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (82)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (83)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(16)`
 - [開源模擬器專案 (Emulators)](#emulators) `(21)`
-- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(21)`
+- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(22)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(14)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
 
@@ -26,9 +26,9 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(3)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (98)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(49)`
-- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(15)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (103)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(53)`
+- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(16)`
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(20)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
@@ -138,6 +138,7 @@
 | [**igawa6/dusklight**](https://github.com/igawa6/dusklight) | ✅ 是 | Dusklight 移植專案之社群維護分支 |
 | [**huangqian8/SwitchScript**](https://github.com/huangqian8/SwitchScript) | ✅ 是 | 任天堂 Switch 大氣層客製化引導整合包產生指令碼 |
 | [**easyworld/hekate**](https://github.com/easyworld/hekate) | ✅ 是 | 任天堂 Switch 繁體/簡體中文圖形介面引導載入程式 (Hekate) |
+| [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | ✅ 是 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
 | [**Sanster/IOPaint**](https://github.com/Sanster/IOPaint) | ✅ 是 | 由先進 AI 模型驅動的圖片修補工具，可移除照片中的多餘物件、瑕疵或路人（支援 Stable Diffusion 重繪） |
 | [**wesbos/3d-model-anything**](https://github.com/wesbos/3d-model-anything) | ✅ 是 | 利用 iPhone LiDAR 與照片拍攝重建可編輯的 Three.js 3D 房間模型並在瀏覽器中瀏覽 |
 
@@ -251,11 +252,15 @@
 | [**onyx-dot-app/onyx**](https://github.com/onyx-dot-app/onyx) | ✅ 是 | 企業級開源 AI 知識庫檢索與多模型對話平台 (原 Danswer) |
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ❌ 否 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
+| [**Asymptote-Labs/agent-beacon**](https://github.com/Asymptote-Labs/agent-beacon) | ✅ 是 | The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu |
+| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | ✅ 是 | Game-Anything: Play Games. Learn Anything |
+| [**Tongyi-MAI/OpenGCUA**](https://github.com/Tongyi-MAI/OpenGCUA) | ✅ 是 | An open-source stack for generalist computer-use agents, combining code execution, GUI interaction, and cross-device control. |
+| [**DayuanJiang/next-ai-draw-io**](https://github.com/DayuanJiang/next-ai-draw-io) | ✅ 是 | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. |
 | [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | ✅ 是 | Open-source Grok Bot alternative with a virtual machine that bots can use |
 | [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ✅ 是 | Chrome DevTools for coding agents |
 | [**WeftCut/WeftCut**](https://github.com/WeftCut/WeftCut) | ✅ 是 | Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client. |
 | [**EL4CTEO/blender-skills**](https://github.com/EL4CTEO/blender-skills) | ✅ 是 | 專為 Claude Code、Codex、Gemini CLI 與 Cursor 打造的 Blender 5.3 專業 3D 工作流 Agent Skills |
-| [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | ✅ 是 | Forma：1.2 MB 純 Rust 重寫的無頭 Blender 3D B-rep 建模引擎、CLI 與 AI 代理 MCP 伺服器 |
+| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ✅ 是 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server |
 | [**Derrors/iphone-control**](https://github.com/Derrors/iphone-control) | ✅ 是 | 從 Linux 透過 USB 控制實體 iPhone（免 Mac 與付費開發者帳號）並暴露為 AI 代理 MCP 工具 |
 | [**openabdev/openab-computer**](https://github.com/openabdev/openab-computer) | ✅ 是 | OpenAB Computer：透過 MCP 將 Mac 或 Linux 桌面操作能力開放給 AI 代理 |
 | [**isair/jarvis**](https://github.com/isair/jarvis) | ✅ 是 | 100% 私密本地化的桌面 AI 助理，支援無限 MCP 工具、自我學習記憶與本地語音聽寫（跨平台免費 Wispr Flow 替代品） |
@@ -308,6 +313,7 @@
 | [**voidful/hung-yi-lee-skill**](https://github.com/voidful/hung-yi-lee-skill) | ✅ 是 | 蒸餾李宏毅老師深度學習與 Karpathy LLM 概念之 Agent 技能模組 |
 | [**htdt/godogen**](https://github.com/htdt/godogen) | ✅ 是 | 利用 Claude Code / Codex 自主進行 Godot 與 Bevy 遊戲開發的 AI 系統 |
 | [**nexu-io/open-design**](https://github.com/nexu-io/open-design) | ✅ 是 | AI 程式設計代理的 UI 設計與視覺規範外掛 |
+| [**ahmedkhaleel2004/gitdiagram**](https://github.com/ahmedkhaleel2004/gitdiagram) | ✅ 是 | Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL. |
 | [**StayLameBro/backburner**](https://github.com/StayLameBro/backburner) | ✅ 是 | 透過 USB-C 讓 iPhone 協助 Mac 跑 27B 模型，提升長提示詞讀取速度與上下文容量 |
 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | ✅ 是 | 用於多階段程式碼安全稽核的編碼代理技能，產出可獨立驗證的機器可讀結果 |
 | [**multica-ai/andrej-karpathy-skills**](https://github.com/multica-ai/andrej-karpathy-skills) | ❌ 否 | 基於 Andrej Karpathy 對 LLM 寫程式常見失誤觀察所整理的 CLAUDE.md 行為準則 |
