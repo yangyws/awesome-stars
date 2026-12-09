@@ -235,7 +235,11 @@ CATEGORY_DEFINITIONS = [
                     "armada-os/armada": "類 SteamOS 風格的 ARM 架構掌機 Linux 發行版",
                     "wang1025475397/Pegasus_GameRomManager": "Pegasus 遊戲 ROM 管理工具，支援線上抓取遊戲媒體與封面資訊",
                     "retrohrai/Releases": "RetroHR 發布庫，掌機復古遊戲相關支援套件",
-                    "JoeCorrell/wemu-release": "wemu 掌機模擬與啟動器發布版本"
+                    "JoeCorrell/wemu-release": "wemu 掌機模擬與啟動器發布版本",
+                    "Droid-Deck/DroidDeck": "將 SteamOS 遊戲體驗帶到 Android 掌機的遊戲前端啟動器",
+                    "KansoMirai/CocoonFE": "掌機遊戲前端啟動器專案 (CocoonFE)",
+                    "carcaschoi/tinfoil-json": "Switch Tinfoil JSON 索引與資源清單工具",
+                    "hardwaresteam/BetterFrame": "Steam Frame 掌機／裝置功能擴充與強化工具"
                 }
             },
             {
@@ -259,7 +263,10 @@ CATEGORY_DEFINITIONS = [
                     "R-YaTian/DraStic_rev_i18n": "NDS 模擬器 DraStic 繁中與在地化逆向修正版",
                     "ARMSX2/ARMSX2": "PlayStation 2 模擬器 ARM64 Android 移植專案",
                     "ARMSX2/ARMSX3": "RPCS3 (PS3 模擬器) 之 ARM64 Android 移植專案",
-                    "rfandango/XenDroid": "XenDroid 模擬器相關核心與執行環境移植"
+                    "rfandango/XenDroid": "XenDroid 模擬器相關核心與執行環境移植",
+                    "Maddex712/WiiDS": "在 AYN Thor 原生執行 Wii 與 GameCube 遊戲並支援 NDS 風格雙螢幕的模擬器專案",
+                    "igawa6/eden-duo": "支援雙螢幕掌機的 Eden Nintendo Switch 模擬器分支",
+                    "mkaflowski/PPSSPP-Duo": "支援雙螢幕顯示的 PPSSPP PSP 模擬器分支"
                 }
             },
             {
@@ -289,7 +296,9 @@ CATEGORY_DEFINITIONS = [
                     "TwilitRealm/dusklight": "經典冒險遊戲 PC 與現代掌機移植專案",
                     "igawa6/dusklight": "Dusklight 移植專案之社群維護分支",
                     "huangqian8/SwitchScript": "任天堂 Switch 大氣層客製化引導整合包產生指令碼",
-                    "easyworld/hekate": "任天堂 Switch 繁體/簡體中文圖形介面引導載入程式 (Hekate)"
+                    "easyworld/hekate": "任天堂 Switch 繁體/簡體中文圖形介面引導載入程式 (Hekate)",
+                    "rushiranpise/Shizuku-Next": "功能更豐富的 Shizuku 分支版本，強化設定流程、穩定度、介面與更多啟動方式",
+                    "gaho727/rockmanx-survivors": "洛克人 X 主題倖存者風格同人遊戲專案"
                 }
             },
             {
@@ -304,7 +313,9 @@ CATEGORY_DEFINITIONS = [
                     "utkarshdalal/GameNative": "Android 上原生執行 Steam、Epic、GOG 等 PC 遊戲的啟動與相容層",
                     "brunodev85/winlator": "經典 Android 執行 Windows (x86_64) 應用程式與 PC 遊戲之轉譯容器",
                     "Producdevity/gamehub-lite": "GameHub Lite 社群維護修改版，支援掌機遊戲啟動",
-                    "The412Banner/BannerHub": "GameHub ReVanced 增強版，擴展 GOG、Epic 支援與介面自訂"
+                    "The412Banner/BannerHub": "GameHub ReVanced 增強版，擴展 GOG、Epic 支援與介面自訂",
+                    "kksimp/Mac.apk": "在 Apple Silicon Mac 上原生執行 Android 應用程式的工具",
+                    "LiberNT/LiberNT": "以 C 語言開發的自由開源 Windows 相容作業系統"
                 }
             },
             {
@@ -371,7 +382,12 @@ CATEGORY_DEFINITIONS = [
                 "repos": {
                     "Genymobile/scrcpy": "透過 USB / TCP-IP 投射與控制 Android 裝置螢幕（低延遲、高解析度）",
                     "rustdesk/rustdesk": "開源全平台遠端桌面連線工具，支援自建伺服器",
-                    "deskflow/deskflow": "在多台電腦之間共享一套鍵盤與滑鼠（Synergy/Barrier 開源繼承者）"
+                    "deskflow/deskflow": "在多台電腦之間共享一套鍵盤與滑鼠（Synergy/Barrier 開源繼承者）",
+                    "tetheron/tetheron": "以 Rust 開發的跨網路 Android 連接 Linux 桌面協作工具（對標 Windows 手機連結）",
+                    "Saffsanity/sill": "免伺服器開源工具：將 Mac 任一視窗即時投射到 iPhone / iPad 並支援觸控、Apple Pencil、觸控板與鍵盤",
+                    "jqssun/android-airplay-server": "首款支援鏡像、影片與音訊的 Android 開源 AirPlay 接收伺服器",
+                    "tailscale/tailcat": "透過 Tailscale 資料平面運作（免控制平面）的類 netcat 網路傳輸工具",
+                    "net-merge/net-merge": "在 Windows、macOS、Linux 與 Android 同時整合 Wi-Fi、有線網路與行動網路的連線負載平衡工具"
                 }
             }
         ]
@@ -397,7 +413,8 @@ CATEGORY_DEFINITIONS = [
                     "bytedance/UI-TARS-desktop": "多模態 GUI 視覺操控 AI 代理框架 (UI-TARS)",
                     "onyx-dot-app/onyx": "企業級開源 AI 知識庫檢索與多模型對話平台 (原 Danswer)",
                     "dongsheng123132/u-claw": "OpenClaw AI 助理離線免安裝整合環境",
-                    "shengyu-meng/ClawLibrary": "2D 像素遊戲風格的 AI 代理控制中心與視覺化介面"
+                    "shengyu-meng/ClawLibrary": "2D 像素遊戲風格的 AI 代理控制中心與視覺化介面",
+                    "anthropics/financial-services": "Anthropic 官方金融服務相關 AI 應用與工具資源"
                 }
             },
             {
@@ -435,7 +452,9 @@ CATEGORY_DEFINITIONS = [
                     "Mininglamp-AI/Mano-P": "開源邊緣裝置視覺-語言-動作 (GUI-VLA) 操控模型",
                     "Edge0-AI/Edge0": "邊緣端 AI 自動化與推論架構專案",
                     "ornith-ai/Ornith-1": "輕量化多模態邊緣推論模型專案",
-                    "resemble-ai/chatterbox": "Resemble AI 開源的頂尖語音合成（SoTA TTS）模型"
+                    "resemble-ai/chatterbox": "Resemble AI 開源的頂尖語音合成（SoTA TTS）模型",
+                    "joshhu/looped-qwen4-4spark": "使用 4 台 DGX Spark 從原版 Qwen4-35B-A3B 訓練 Looped Transformer 的原理、腳本與完整訓練紀錄",
+                    "index-tts/index-tts": "工業級可控且高效率的零樣本語音合成系統 (Zero-Shot TTS)"
                 }
             },
             {
@@ -475,7 +494,8 @@ CATEGORY_DEFINITIONS = [
                     "thedogecraft/sparkle": "精緻現代的 Windows 瘦身與系統加速應用程式",
                     "AdventDevInc/kudu": "跨平台 (Win/Mac/Linux) 開源垃圾清理、快取掃描與安全管理工具",
                     "builtbybel/FluentTweaker": "微軟風格 Fluent 介面之 Windows 深度調校輔助工具",
-                    "apple/container": "Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具"
+                    "apple/container": "Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具",
+                    "microsoft/WindowsDeveloperConfig": "微軟官方 Windows 開發環境自動化安裝與設定腳本工具"
                 }
             },
             {
@@ -502,7 +522,17 @@ CATEGORY_DEFINITIONS = [
                     "bashalarmistalt/decimen-optical-transfer": "光學資料安全單向傳輸與驗證工具",
                     "LobsterTrap/tank-os": "輕量嵌入式作業系統概念原型",
                     "wdzeng/shopee-coins-bot": "台灣蝦皮每日簽到與領取蝦幣自動化機器人",
-                    "subhra74/xdm": "Xtreme Download Manager：高速穩定的跨平台開源下載加速器與影音擷取工具"
+                    "subhra74/xdm": "Xtreme Download Manager：高速穩定的跨平台開源下載加速器與影音擷取工具",
+                    "grapedjuice/ytm-rs": "以 Rust 開發的原生 YouTube Music 桌面播放器（無 Electron、支援同步卡拉 OK 歌詞與 30 種主題）",
+                    "coollabsio/coolify": "可自託管的開源 PaaS 平台（替代 Vercel / Heroku / Netlify，支援一鍵部署 360+ 服務）",
+                    "25Dark25/ObsLite": "以 Rust 開發的輕量級 OBS 風格螢幕錄影工具（支援硬體 H.264 錄製 MP4、桌面／麥克風音訊與全域快捷鍵）",
+                    "xevrion/hatchzip": "免費開源跨平台原地解壓縮工具（ZIP / 7z / RAR / tar），無需額外暫存空間",
+                    "Reukix/Reloc": "iOS 配件層級定位模擬器（iAP2 / MFi-v3 / NMEA）",
+                    "anefzaoui/misterdownloadmanager": "純 Rust 從零開發的跨平台開源高速下載管理員",
+                    "marmottajr/habblaud": "TypeScript 開發的 Habblaud 應用工具專案",
+                    "hmjz100/LinkSwift": "基於 JavaScript 的雲端硬碟直鏈下載位址擷取工具",
+                    "vChewing/vChewing-macOS": "唯音輸入法 macOS 版：純 Swift 開發、同時支援注音與拼音的免費開源輸入法",
+                    "baoxin1100/TranslatorX": "即時視窗文字翻譯工具，可將目標視窗內容翻譯並浮動顯示於上方"
                 }
             },
             {
