@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-264-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-08-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-265-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-09-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -260,7 +260,7 @@
 | [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ✅ 是 | Chrome DevTools for coding agents |
 | [**WeftCut/WeftCut**](https://github.com/WeftCut/WeftCut) | ✅ 是 | Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client. |
 | [**EL4CTEO/blender-skills**](https://github.com/EL4CTEO/blender-skills) | ✅ 是 | 專為 Claude Code、Codex、Gemini CLI 與 Cursor 打造的 Blender 5.3 專業 3D 工作流 Agent Skills |
-| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ✅ 是 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server |
+| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ✅ 是 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
 | [**Derrors/iphone-control**](https://github.com/Derrors/iphone-control) | ✅ 是 | 從 Linux 透過 USB 控制實體 iPhone（免 Mac 與付費開發者帳號）並暴露為 AI 代理 MCP 工具 |
 | [**openabdev/openab-computer**](https://github.com/openabdev/openab-computer) | ✅ 是 | OpenAB Computer：透過 MCP 將 Mac 或 Linux 桌面操作能力開放給 AI 代理 |
 | [**isair/jarvis**](https://github.com/isair/jarvis) | ✅ 是 | 100% 私密本地化的桌面 AI 助理，支援無限 MCP 工具、自我學習記憶與本地語音聽寫（跨平台免費 Wispr Flow 替代品） |
