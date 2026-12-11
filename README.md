@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-272-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-10-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-281-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-11-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,9 +14,9 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (97)
-- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(20)`
-- [開源模擬器專案 (Emulators)](#emulators) `(26)`
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (100)
+- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(21)`
+- [開源模擬器專案 (Emulators)](#emulators) `(28)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(25)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
@@ -26,10 +26,10 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(8)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (109)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(56)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (113)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(59)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(16)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(23)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
 ### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (48)
@@ -83,6 +83,7 @@
 | [**KansoMirai/CocoonFE**](https://github.com/KansoMirai/CocoonFE) | ✅ 是 | 掌機遊戲前端啟動器專案 (CocoonFE) |
 | [**carcaschoi/tinfoil-json**](https://github.com/carcaschoi/tinfoil-json) | ❌ 否 | Switch Tinfoil JSON 索引與資源清單工具 |
 | [**hardwaresteam/BetterFrame**](https://github.com/hardwaresteam/BetterFrame) | ❌ 否 | Steam Frame 掌機／裝置功能擴充與強化工具 |
+| [**RetroidPocket/Retroid_Dual_Screen_Add-on_Support**](https://github.com/RetroidPocket/Retroid_Dual_Screen_Add-on_Support) | ✅ 是 | Retroid Dual Screen Add-on Support |
 | [**VaderChen/AppleJuice**](https://github.com/VaderChen/AppleJuice) | ✅ 是 | Apple Silicon Mac 原生 Windows 相容層與啟動器，靜態連結 AppleJuiceKernel 執行 x86/x64 程式並將 Windows API 映射至 macOS 與 Metal |
 | [**VivaLaVent/ps5-bazzite-deck**](https://github.com/VivaLaVent/ps5-bazzite-deck) | ✅ 是 | 將 PS5 改造成 Steam 主機：搭載 Bazzite 與 Steam 遊戲模式並支援一鍵更新 |
 | [**EstebanPdN/zelda-tmc-3ds**](https://github.com/EstebanPdN/zelda-tmc-3ds) | ✅ 是 | 基於 Project Picori 開發的《薩爾達傳說：縮小帽》Nintendo 3DS 原生移植版 |
@@ -109,8 +110,10 @@
 | [**Maddex712/WiiDS**](https://github.com/Maddex712/WiiDS) | ✅ 是 | 在 AYN Thor 原生執行 Wii 與 GameCube 遊戲並支援 NDS 風格雙螢幕的模擬器專案 |
 | [**igawa6/eden-duo**](https://github.com/igawa6/eden-duo) | ✅ 是 | 支援雙螢幕掌機的 Eden Nintendo Switch 模擬器分支 |
 | [**mkaflowski/PPSSPP-Duo**](https://github.com/mkaflowski/PPSSPP-Duo) | ✅ 是 | 支援雙螢幕顯示的 PPSSPP PSP 模擬器分支 |
+| [**libretro/RetroArch**](https://github.com/libretro/RetroArch) | ✅ 是 | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. |
+| [**hrydgard/ppsspp**](https://github.com/hrydgard/ppsspp) | ✅ 是 | A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues. |
 | [**danielcamilo1/cemu-plus**](https://github.com/danielcamilo1/cemu-plus) | ✅ 是 | Cemu Android port with Lossless Scaling frame generation |
-| [**aedurappa/CemuBones**](https://github.com/aedurappa/CemuBones) | ❌ 否 | 暫無描述 |
+| [**aedurappa/CemuBones**](https://github.com/aedurappa/CemuBones) | ❌ 否 | Cemu Bones is an Android emulator |
 | [**wheresryan22/anatomy**](https://github.com/wheresryan22/anatomy) | ✅ 是 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
 | [**google-research/harness2**](https://github.com/google-research/harness2) | ✅ 是 | 暫無描述 |
 | [**Roberto-Nessy/OoT3D_Standalone_Free_Cam**](https://github.com/Roberto-Nessy/OoT3D_Standalone_Free_Cam) | ✅ 是 | 暫無描述 |
@@ -269,9 +272,12 @@
 | [**agenvoy/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ✅ 是 | 單一 Go 執行檔自託管 AI 代理，具備自我修復工具與沙盒測試能力 |
 | [**bytedance/UI-TARS-desktop**](https://github.com/bytedance/UI-TARS-desktop) | ✅ 是 | 多模態 GUI 視覺操控 AI 代理框架 (UI-TARS) |
 | [**onyx-dot-app/onyx**](https://github.com/onyx-dot-app/onyx) | ✅ 是 | 企業級開源 AI 知識庫檢索與多模型對話平台 (原 Danswer) |
-| [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ❌ 否 | OpenClaw AI 助理離線免安裝整合環境 |
+| [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ✅ 是 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
+| [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | ✅ 是 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) | ✅ 是 | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. |
+| [**genspark-ai/genoffice**](https://github.com/genspark-ai/genoffice) | ✅ 是 | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. |
 | [**VaderChen/AgenticOS**](https://github.com/VaderChen/AgenticOS) | ✅ 是 | AgenticOS is an agent operating system for x64 and ARM64, built with Rust services and a native desktop. |
 | [**obsidianmd/obsidian-skills**](https://github.com/obsidianmd/obsidian-skills) | ✅ 是 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
 | [**Asymptote-Labs/agent-beacon**](https://github.com/Asymptote-Labs/agent-beacon) | ✅ 是 | The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu |
@@ -361,6 +367,7 @@
 | [**resemble-ai/chatterbox**](https://github.com/resemble-ai/chatterbox) | ✅ 是 | Resemble AI 開源的頂尖語音合成（SoTA TTS）模型 |
 | [**joshhu/looped-qwen4-4spark**](https://github.com/joshhu/looped-qwen4-4spark) | ✅ 是 | 使用 4 台 DGX Spark 從原版 Qwen4-35B-A3B 訓練 Looped Transformer 的原理、腳本與完整訓練紀錄 |
 | [**index-tts/index-tts**](https://github.com/index-tts/index-tts) | ✅ 是 | 工業級可控且高效率的零樣本語音合成系統 (Zero-Shot TTS) |
+| [**EyitoCODE/vita-native**](https://github.com/EyitoCODE/vita-native) | ✅ 是 | Android library and local build workflow for supported PS Vita games. |
 | [**toeverything/AFFiNE**](https://github.com/toeverything/AFFiNE) | ✅ 是 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.  |
 | [**jasontitus/loopedqwen**](https://github.com/jasontitus/loopedqwen) | ✅ 是 | Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff |
 | [**Hao0321/Editkin**](https://github.com/Hao0321/Editkin) | ✅ 是 | Editkin 社群開源版：本地優先的 AI 影片剪輯器，支援時間軸編輯與結構化 AI 指令 |
