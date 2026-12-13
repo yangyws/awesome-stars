@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
 [![Stars Count](https://img.shields.io/badge/Total%20Stars-283-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-12-green?style=for-the-badge)](https://github.com/yangyws)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-13-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,12 +14,12 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (100)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (99)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(21)`
 - [開源模擬器專案 (Emulators)](#emulators) `(28)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(25)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
-- [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
+- [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(9)`
 
 ### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (23)
 - [Moonlight & Sunshine 生態系](#moonlight-and-sunshine) `(6)`
@@ -196,7 +196,6 @@
 | [**Hidotu-Labs/AvoryOS**](https://github.com/Hidotu-Labs/AvoryOS) | ✅ 是 | 64 bit Open source Operating System that is compatible with linux ABI https://discord.gg/2kdRMbjTfu |
 | [**DM74164/TaskbarPopup**](https://github.com/DM74164/TaskbarPopup) | ✅ 是 | Windows 10/11即用即走式任务栏：窗口最大化时自动藏起任务栏并铺满屏幕，使用按键快捷呼出迷你任务栏。Windows 10/11 Use-and-Go Taskbar: auto-hides and lets the window fill the screen whenever it's maximized; a hotkey instantly summons a mini taskbar. |
 | [**playportdev/playport**](https://github.com/playportdev/playport) | ✅ 是 | 在未越獄的 iPhone 上本機執行 64 位元與 32 位元 Windows 遊戲（免串流、免雲端） |
-| [**HeyOkay/HaloBattery**](https://github.com/HeyOkay/HaloBattery) | ✅ 是 | 在 Windows 系統匣即時顯示滑鼠、鍵盤、耳機、手把與智慧裝置的電池電量 |
 | [**distilledorion-sketch/Initial-D-Arcade-Stage-3-Reimagined**](https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Reimagined) | ✅ 是 | 以 Unity 重製的《頭文字D Arcade Stage 3》粉絲專案，支援原生玩法、線上對戰與排行榜重播 |
 
 [⬆ 回到目錄導覽](#toc)
