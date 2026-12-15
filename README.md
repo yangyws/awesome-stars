@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-283-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-14-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-288-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-15-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,9 +14,9 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (99)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (100)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(21)`
-- [開源模擬器專案 (Emulators)](#emulators) `(28)`
+- [開源模擬器專案 (Emulators)](#emulators) `(29)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(25)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(9)`
@@ -26,14 +26,14 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(8)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (113)
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (114)
 - [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(59)`
-- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(16)`
+- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(17)`
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (48)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(15)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (50)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(17)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(30)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(3)`
 
@@ -110,6 +110,7 @@
 | [**Maddex712/WiiDS**](https://github.com/Maddex712/WiiDS) | ✅ 是 | 在 AYN Thor 原生執行 Wii 與 GameCube 遊戲並支援 NDS 風格雙螢幕的模擬器專案 |
 | [**igawa6/eden-duo**](https://github.com/igawa6/eden-duo) | ✅ 是 | 支援雙螢幕掌機的 Eden Nintendo Switch 模擬器分支 |
 | [**mkaflowski/PPSSPP-Duo**](https://github.com/mkaflowski/PPSSPP-Duo) | ✅ 是 | 支援雙螢幕顯示的 PPSSPP PSP 模擬器分支 |
+| [**RoutineMiku/apkstart**](https://github.com/RoutineMiku/apkstart) | ✅ 是 | Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时 |
 | [**libretro/RetroArch**](https://github.com/libretro/RetroArch) | ✅ 是 | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. |
 | [**hrydgard/ppsspp**](https://github.com/hrydgard/ppsspp) | ✅ 是 | A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues. |
 | [**danielcamilo1/cemu-plus**](https://github.com/danielcamilo1/cemu-plus) | ✅ 是 | Cemu Android port with Lossless Scaling frame generation |
@@ -301,7 +302,7 @@
 | [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | ✅ 是 | Ruflo 代理編排框架：部署多角色協作群集（Swarm）、協調自主工作流並原生整合 Claude Code / Codex |
 | [**rtk-ai/rtk**](https://github.com/rtk-ai/rtk) | ✅ 是 | 單一執行檔 Rust CLI 代理工具，可替常見開發指令減少 60–90% 的 LLM Token 消耗 |
 | [**HKUDS/nanobot**](https://github.com/HKUDS/nanobot) | ✅ 是 | 輕量級開源個人 AI 代理框架 |
-| [**nightly-labs/openbot**](https://github.com/nightly-labs/openbot) | ✅ 是 | 本地優先的桌面 AI 隊友工作區，支援 Codex、Claude 與 Grok 搭配跨平台行動遠端控制 |
+| [**openbot-hub/openbot**](https://github.com/openbot-hub/openbot) | ✅ 是 | OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace. |
 | [**WealthyV/openchatx-mcp**](https://github.com/WealthyV/openchatx-mcp) | ✅ 是 | 將 ChatGPT 變成可操作電腦、呼叫本地工具與連結外部知識庫的本地代理執行環境 |
 | [**HKUDS/CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | ✅ 是 | CLI-Anything：讓所有專業軟體都能變成 AI 代理原生可用的命令列工具 |
 | [**TauricResearch/TradingAgents**](https://github.com/TauricResearch/TradingAgents) | ✅ 是 | TradingAgents：面向金融研究的多代理協作交易分析框架 |
@@ -340,6 +341,7 @@
 | [**voidful/hung-yi-lee-skill**](https://github.com/voidful/hung-yi-lee-skill) | ✅ 是 | 蒸餾李宏毅老師深度學習與 Karpathy LLM 概念之 Agent 技能模組 |
 | [**htdt/godogen**](https://github.com/htdt/godogen) | ✅ 是 | 利用 Claude Code / Codex 自主進行 Godot 與 Bevy 遊戲開發的 AI 系統 |
 | [**nexu-io/open-design**](https://github.com/nexu-io/open-design) | ✅ 是 | AI 程式設計代理的 UI 設計與視覺規範外掛 |
+| [**zhaoxuya520/reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) | ✅ 是 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
 | [**ahmedkhaleel2004/gitdiagram**](https://github.com/ahmedkhaleel2004/gitdiagram) | ✅ 是 | Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL. |
 | [**StayLameBro/backburner**](https://github.com/StayLameBro/backburner) | ✅ 是 | 透過 USB-C 讓 iPhone 協助 Mac 跑 27B 模型，提升長提示詞讀取速度與上下文容量 |
 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | ✅ 是 | 用於多階段程式碼安全稽核的編碼代理技能，產出可獨立驗證的機器可讀結果 |
@@ -421,6 +423,8 @@
 | [**builtbybel/FluentTweaker**](https://github.com/builtbybel/FluentTweaker) | ✅ 是 | 微軟風格 Fluent 介面之 Windows 深度調校輔助工具 |
 | [**apple/container**](https://github.com/apple/container) | ✅ 是 | Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具 |
 | [**microsoft/WindowsDeveloperConfig**](https://github.com/microsoft/WindowsDeveloperConfig) | ✅ 是 | 微軟官方 Windows 開發環境自動化安裝與設定腳本工具 |
+| [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | ✅ 是 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| [**Koimsurai/Arke**](https://github.com/Koimsurai/Arke) | ✅ 是 | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. |
 | [**biolend83/tubehaus**](https://github.com/biolend83/tubehaus) | ✅ 是 | 重視隱私的 YouTube 替代客戶端：支援 Docker 自託管網頁版與跨平台原生 App，免 Google 帳號、零追蹤 |
 | [**iliyami/MacSai**](https://github.com/iliyami/MacSai) | ✅ 是 | Mac Sai：Swift 6 與 SwiftUI 打造的開源 macOS 清理、系統最佳化與惡意軟體掃描工具（CleanMyMac 免費替代品） |
 | [**alchaplinsky/osoji**](https://github.com/alchaplinsky/osoji) | ✅ 是 | Osoji：Rust 開發的高速、精緻磁碟空間分析與安全清理工具 |
