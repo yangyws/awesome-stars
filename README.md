@@ -1,6 +1,6 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-288-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-289-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-16-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
@@ -21,10 +21,10 @@
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(9)`
 
-### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (23)
+### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (24)
 - [Moonlight & Sunshine 生態系](#moonlight-and-sunshine) `(6)`
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
-- [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(8)`
+- [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(9)`
 
 ### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (114)
 - [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(59)`
@@ -251,6 +251,7 @@
 | [**jqssun/android-airplay-server**](https://github.com/jqssun/android-airplay-server) | ✅ 是 | 首款支援鏡像、影片與音訊的 Android 開源 AirPlay 接收伺服器 |
 | [**tailscale/tailcat**](https://github.com/tailscale/tailcat) | ✅ 是 | 透過 Tailscale 資料平面運作（免控制平面）的類 netcat 網路傳輸工具 |
 | [**net-merge/net-merge**](https://github.com/net-merge/net-merge) | ✅ 是 | 在 Windows、macOS、Linux 與 Android 同時整合 Wi-Fi、有線網路與行動網路的連線負載平衡工具 |
+| [**LewisOrton/tailremote**](https://github.com/LewisOrton/tailremote) | ✅ 是 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN. |
 
 [⬆ 回到目錄導覽](#toc)
 
