@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-292-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-18-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-298-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-19-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -26,14 +26,14 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(9)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (115)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(59)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (117)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(61)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(18)`
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (50)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(17)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (52)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(19)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(30)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(3)`
 
@@ -277,6 +277,9 @@
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ✅ 是 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
+| [**thesysdev/openui**](https://github.com/thesysdev/openui) | ✅ 是 | The Open Standard for Generative UI |
+| [**duozokker/bridge-anything**](https://github.com/duozokker/bridge-anything) | ❌ 否 | Your app needs data from software without an API. An agent skill that builds the bridge (REST, MCP, CLI) with REA. |
+| [**zheznanohana/nekodrop**](https://github.com/zheznanohana/nekodrop) | ✅ 是 | One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。 |
 | [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | ✅ 是 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
 | [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) | ✅ 是 | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. |
 | [**genspark-ai/genoffice**](https://github.com/genspark-ai/genoffice) | ✅ 是 | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. |
@@ -322,7 +325,6 @@
 | [**gptme/gptme**](https://github.com/gptme/gptme) | ✅ 是 | 在終端機運作的本地 AI 代理，配備終端、寫程式與瀏覽網頁工具以建立持久自主代理 |
 | [**mvanhorn/cli-printing-press**](https://github.com/mvanhorn/cli-printing-press) | ✅ 是 | 專為 AI 代理設計的 CLI 生成與 API 探索工具，支援 SQLite 同步與離線搜尋 |
 | [**IvanMurzak/Unity-MCP**](https://github.com/IvanMurzak/Unity-MCP) | ✅ 是 | 專為 Unity 引擎打造的 AI 技能、MCP 工具與 CLI，一行程式碼即可將 C# 方法轉為工具 |
-| [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) | ✅ 是 | Hindsight: Agent Memory That Learns |
 | [**iFurySt/open-browser-use**](https://github.com/iFurySt/open-browser-use) | ✅ 是 | 平台中立的 AI 瀏覽器自動化工具，提供 CLI 與多語言 SDK 直接操作真實 Chrome 分頁 |
 | [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | ✅ 是 | OpenHands：AI 驅動的自動化軟體開發代理平台 |
 | [**pardnchiu/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ✅ 是 | Go 語言開發的本地 24/7 AI 代理執行框架，支援自動建置工具、MCP 與 Ollama |
@@ -426,6 +428,8 @@
 | [**builtbybel/FluentTweaker**](https://github.com/builtbybel/FluentTweaker) | ✅ 是 | 微軟風格 Fluent 介面之 Windows 深度調校輔助工具 |
 | [**apple/container**](https://github.com/apple/container) | ✅ 是 | Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具 |
 | [**microsoft/WindowsDeveloperConfig**](https://github.com/microsoft/WindowsDeveloperConfig) | ✅ 是 | 微軟官方 Windows 開發環境自動化安裝與設定腳本工具 |
+| [**shadijhade/glint**](https://github.com/shadijhade/glint) | ✅ 是 | A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu. |
+| [**DayuanJiang/PecoFence**](https://github.com/DayuanJiang/PecoFence) | ✅ 是 | A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable. |
 | [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | ✅ 是 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
 | [**Koimsurai/Arke**](https://github.com/Koimsurai/Arke) | ✅ 是 | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. |
 | [**biolend83/tubehaus**](https://github.com/biolend83/tubehaus) | ✅ 是 | 重視隱私的 YouTube 替代客戶端：支援 Docker 自託管網頁版與跨平台原生 App，免 Google 帳號、零追蹤 |
