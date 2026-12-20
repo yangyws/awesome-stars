@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-298-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-19-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-303-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-20-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,17 +14,17 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (101)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (103)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(21)`
-- [開源模擬器專案 (Emulators)](#emulators) `(29)`
+- [開源模擬器專案 (Emulators)](#emulators) `(30)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(26)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
-- [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(9)`
+- [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
 
-### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (24)
+### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (25)
 - [Moonlight & Sunshine 生態系](#moonlight-and-sunshine) `(6)`
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
-- [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(9)`
+- [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
 ### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (117)
 - [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(61)`
@@ -32,8 +32,8 @@
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (52)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(19)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (54)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(21)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(30)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(3)`
 
@@ -110,6 +110,7 @@
 | [**Maddex712/WiiDS**](https://github.com/Maddex712/WiiDS) | ✅ 是 | 在 AYN Thor 原生執行 Wii 與 GameCube 遊戲並支援 NDS 風格雙螢幕的模擬器專案 |
 | [**igawa6/eden-duo**](https://github.com/igawa6/eden-duo) | ✅ 是 | 支援雙螢幕掌機的 Eden Nintendo Switch 模擬器分支 |
 | [**mkaflowski/PPSSPP-Duo**](https://github.com/mkaflowski/PPSSPP-Duo) | ✅ 是 | 支援雙螢幕顯示的 PPSSPP PSP 模擬器分支 |
+| [**Olmectron/3ds-nx**](https://github.com/Olmectron/3ds-nx) | ✅ 是 | 3DS games you own, recompiled for Nintendo Switch (private while testing) |
 | [**RoutineMiku/apkstart**](https://github.com/RoutineMiku/apkstart) | ✅ 是 | Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时 |
 | [**libretro/RetroArch**](https://github.com/libretro/RetroArch) | ✅ 是 | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. |
 | [**hrydgard/ppsspp**](https://github.com/hrydgard/ppsspp) | ✅ 是 | A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues. |
@@ -195,6 +196,7 @@
 | [**OpenStickCommunity/GP2040-CE**](https://github.com/OpenStickCommunity/GP2040-CE) | ✅ 是 | 基於 RP2040 的開源多平台低延遲搖桿/格鬥手把韌體 |
 | [**sezanzeb/input-remapper**](https://github.com/sezanzeb/input-remapper) | ✅ 是 | Linux / 掌機裝置按鍵映射與巨集客製化工具 |
 | [**SplitScreen-Me/splitscreenme-nucleus**](https://github.com/SplitScreen-Me/splitscreenme-nucleus) | ✅ 是 | Nucleus Co-op 本地多人分割螢幕同樂多開管理工具 |
+| [**AprilNEA/OpenLogi**](https://github.com/AprilNEA/OpenLogi) | ✅ 是 | ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry. |
 | [**Hidotu-Labs/AvoryOS**](https://github.com/Hidotu-Labs/AvoryOS) | ✅ 是 | 64 bit Open source Operating System that is compatible with linux ABI https://discord.gg/2kdRMbjTfu |
 | [**DM74164/TaskbarPopup**](https://github.com/DM74164/TaskbarPopup) | ✅ 是 | Windows 10/11即用即走式任务栏：窗口最大化时自动藏起任务栏并铺满屏幕，使用按键快捷呼出迷你任务栏。Windows 10/11 Use-and-Go Taskbar: auto-hides and lets the window fill the screen whenever it's maximized; a hotkey instantly summons a mini taskbar. |
 | [**playportdev/playport**](https://github.com/playportdev/playport) | ✅ 是 | 在未越獄的 iPhone 上本機執行 64 位元與 32 位元 Windows 遊戲（免串流、免雲端） |
@@ -252,6 +254,7 @@
 | [**jqssun/android-airplay-server**](https://github.com/jqssun/android-airplay-server) | ✅ 是 | 首款支援鏡像、影片與音訊的 Android 開源 AirPlay 接收伺服器 |
 | [**tailscale/tailcat**](https://github.com/tailscale/tailcat) | ✅ 是 | 透過 Tailscale 資料平面運作（免控制平面）的類 netcat 網路傳輸工具 |
 | [**net-merge/net-merge**](https://github.com/net-merge/net-merge) | ✅ 是 | 在 Windows、macOS、Linux 與 Android 同時整合 Wi-Fi、有線網路與行動網路的連線負載平衡工具 |
+| [**InukaAsith/TwinDesk**](https://github.com/InukaAsith/TwinDesk) | ✅ 是 |  All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed. |
 | [**LewisOrton/tailremote**](https://github.com/LewisOrton/tailremote) | ✅ 是 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN. |
 
 [⬆ 回到目錄導覽](#toc)
@@ -428,6 +431,8 @@
 | [**builtbybel/FluentTweaker**](https://github.com/builtbybel/FluentTweaker) | ✅ 是 | 微軟風格 Fluent 介面之 Windows 深度調校輔助工具 |
 | [**apple/container**](https://github.com/apple/container) | ✅ 是 | Apple 官方開源用於 macOS 上建立與執行 Linux 容器的輕量工具 |
 | [**microsoft/WindowsDeveloperConfig**](https://github.com/microsoft/WindowsDeveloperConfig) | ✅ 是 | 微軟官方 Windows 開發環境自動化安裝與設定腳本工具 |
+| [**tw93/Mole**](https://github.com/tw93/Mole) | ✅ 是 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. |
+| [**aliumutidiz/frame-rust**](https://github.com/aliumutidiz/frame-rust) | ✅ 是 | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage. |
 | [**shadijhade/glint**](https://github.com/shadijhade/glint) | ✅ 是 | A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu. |
 | [**DayuanJiang/PecoFence**](https://github.com/DayuanJiang/PecoFence) | ✅ 是 | A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable. |
 | [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | ✅ 是 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
