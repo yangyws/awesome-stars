@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
 [![Stars Count](https://img.shields.io/badge/Total%20Stars-303-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-20-green?style=for-the-badge)](https://github.com/yangyws)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-21-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -32,10 +32,10 @@
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (54)
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (55)
 - [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(21)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(30)`
-- [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(3)`
+- [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(4)`
 
 ---
 
@@ -494,6 +494,7 @@
 | :--- | :---: | :--- |
 | [**arendst/Tasmota**](https://github.com/arendst/Tasmota) | ✅ 是 | 經典 ESP8266 與 ESP32 開源物聯網替代韌體 (支援 MQTT/Home Assistant) |
 | [**espressif/esptool**](https://github.com/espressif/esptool) | ✅ 是 | 樂鑫官方 ESP8266 / ESP32 晶片序列埠燒錄與韌體管理工具 |
+| [**ctsite/KazeBridge32**](https://github.com/ctsite/KazeBridge32) | ✅ 是 | ESP32 firmware that bridges Wi-Fi air conditioners, dehumidifiers, air purifiers and fans from Daikin, Panasonic and Hitachi (Taiwan), Mitsubishi Heavy Industries, Dyson and others to Apple Home over HomeKit or Matter, and to MQTT with Home Assistant discovery. |
 | [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | ✅ 是 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
 
 [⬆ 回到目錄導覽](#toc)
