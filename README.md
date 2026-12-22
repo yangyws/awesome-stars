@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
 [![Stars Count](https://img.shields.io/badge/Total%20Stars-303-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-21-green?style=for-the-badge)](https://github.com/yangyws)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-22-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -27,8 +27,8 @@
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
 ### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (117)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(61)`
-- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(18)`
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(62)`
+- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(17)`
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
@@ -255,7 +255,7 @@
 | [**tailscale/tailcat**](https://github.com/tailscale/tailcat) | ✅ 是 | 透過 Tailscale 資料平面運作（免控制平面）的類 netcat 網路傳輸工具 |
 | [**net-merge/net-merge**](https://github.com/net-merge/net-merge) | ✅ 是 | 在 Windows、macOS、Linux 與 Android 同時整合 Wi-Fi、有線網路與行動網路的連線負載平衡工具 |
 | [**InukaAsith/TwinDesk**](https://github.com/InukaAsith/TwinDesk) | ✅ 是 |  All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed. |
-| [**LewisOrton/tailremote**](https://github.com/LewisOrton/tailremote) | ✅ 是 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN. |
+| [**LewisOrton/tailremote**](https://github.com/LewisOrton/tailremote) | ✅ 是 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN. |
 
 [⬆ 回到目錄導覽](#toc)
 
@@ -326,6 +326,7 @@
 | [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | ✅ 是 | Agent S：開源的電腦桌面操作（Computer Use）代理框架 |
 | [**CoplayDev/unity-mcp**](https://github.com/CoplayDev/unity-mcp) | ✅ 是 | Unity MCP 橋接器，讓 AI 助理直接在 Unity 編輯器管理資源、控制場景與編輯腳本 |
 | [**gptme/gptme**](https://github.com/gptme/gptme) | ✅ 是 | 在終端機運作的本地 AI 代理，配備終端、寫程式與瀏覽網頁工具以建立持久自主代理 |
+| [**xingkongliang/skills-manager**](https://github.com/xingkongliang/skills-manager) | ✅ 是 | 輕量桌面應用程式，跨 50+ AI 開發工具統一管理、同步與整理 Agent Skills |
 | [**mvanhorn/cli-printing-press**](https://github.com/mvanhorn/cli-printing-press) | ✅ 是 | 專為 AI 代理設計的 CLI 生成與 API 探索工具，支援 SQLite 同步與離線搜尋 |
 | [**IvanMurzak/Unity-MCP**](https://github.com/IvanMurzak/Unity-MCP) | ✅ 是 | 專為 Unity 引擎打造的 AI 技能、MCP 工具與 CLI，一行程式碼即可將 C# 方法轉為工具 |
 | [**iFurySt/open-browser-use**](https://github.com/iFurySt/open-browser-use) | ✅ 是 | 平台中立的 AI 瀏覽器自動化工具，提供 CLI 與多語言 SDK 直接操作真實 Chrome 分頁 |
@@ -354,7 +355,6 @@
 | [**StayLameBro/backburner**](https://github.com/StayLameBro/backburner) | ✅ 是 | 透過 USB-C 讓 iPhone 協助 Mac 跑 27B 模型，提升長提示詞讀取速度與上下文容量 |
 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | ✅ 是 | 用於多階段程式碼安全稽核的編碼代理技能，產出可獨立驗證的機器可讀結果 |
 | [**multica-ai/andrej-karpathy-skills**](https://github.com/multica-ai/andrej-karpathy-skills) | ❌ 否 | 基於 Andrej Karpathy 對 LLM 寫程式常見失誤觀察所整理的 CLAUDE.md 行為準則 |
-| [**xingkongliang/skills-manager**](https://github.com/xingkongliang/skills-manager) | ✅ 是 | 輕量桌面應用程式，跨 50+ AI 開發工具統一管理、同步與整理 Agent Skills |
 | [**typesafe-ai/skills**](https://github.com/typesafe-ai/skills) | ❌ 否 | 用於搭配 TypeSafe System One API 開發的 Agent Skills 集合 |
 | [**kerpopule/hermes-jev-skills**](https://github.com/kerpopule/hermes-jev-skills) | ✅ 是 | 提供 Hermes、Claude Code 與 Codex 使用的模型路由、記憶壓縮與瀏覽器操作技能 |
 
