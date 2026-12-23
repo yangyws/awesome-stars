@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
 [![Stars Count](https://img.shields.io/badge/Total%20Stars-303-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-22-green?style=for-the-badge)](https://github.com/yangyws)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-23-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -444,7 +444,7 @@
 | [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | 支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案 |
 | [**builtbybel/Bloatynosy**](https://github.com/builtbybel/Bloatynosy) | ✅ 是 | Windows 系統精簡與多餘預載移除工具 |
 | [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ✅ 是 | 透過 Wi-Fi 精簡 Android / Google TV 預載程式，打造類 Apple TV 簡潔首頁 |
-| [**opennookorg/betterwispr**](https://github.com/opennookorg/betterwispr) | ✅ 是 | macOS 開源本地優先語音聽寫 App，支援 Whisper、Parakeet 與 Apple 語音（離線隱私替代 Wispr Flow） |
+| [**opennookorg/betterwispr**](https://github.com/opennookorg/betterwispr) | ❌ 否 | macOS 開源本地優先語音聽寫 App，支援 Whisper、Parakeet 與 Apple 語音（離線隱私替代 Wispr Flow） |
 | [**awesome-selfhosted/awesome-selfhosted**](https://github.com/awesome-selfhosted/awesome-selfhosted) | ❌ 否 | 可自行架設於私有伺服器的免費開源網路服務與網頁應用大全 |
 
 [⬆ 回到目錄導覽](#toc)
