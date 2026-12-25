@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-307-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-24-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-309-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-25-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,10 +14,10 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (103)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (104)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(21)`
 - [開源模擬器專案 (Emulators)](#emulators) `(30)`
-- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(26)`
+- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(27)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
 
@@ -26,8 +26,8 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (120)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(65)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (121)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(66)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(17)`
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
@@ -154,6 +154,7 @@
 | [**easyworld/hekate**](https://github.com/easyworld/hekate) | ✅ 是 | 任天堂 Switch 繁體/簡體中文圖形介面引導載入程式 (Hekate) |
 | [**rushiranpise/Shizuku-Next**](https://github.com/rushiranpise/Shizuku-Next) | ✅ 是 | 功能更豐富的 Shizuku 分支版本，強化設定流程、穩定度、介面與更多啟動方式 |
 | [**gaho727/rockmanx-survivors**](https://github.com/gaho727/rockmanx-survivors) | ❌ 否 | 洛克人 X 主題倖存者風格同人遊戲專案 |
+| [**Cosmo/pectin**](https://github.com/Cosmo/pectin) | ✅ 是 | Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration. |
 | [**locutus5382/Heimdall**](https://github.com/locutus5382/Heimdall) | ✅ 是 | We analyze how the handheld behaves, not how many frames the game renders. Read-only telemetry collector, session Start/Stop, a foreground recorder process, CPU/GPU temperatures and loads, frequency readings, RAM measurements, a Quick Settings tile, and CSV export. No network access. No root. absolutely closed app with no outside communication. |
 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | ✅ 是 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | ✅ 是 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
@@ -280,6 +281,7 @@
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ✅ 是 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
+| [**TargetZero1/paperbat**](https://github.com/TargetZero1/paperbat) | ✅ 是 | Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server. |
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | ✅ 是 | The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. |
 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ✅ 是 | DeepSeek Harness: Everything is a Plugin. |
 | [**trycua/cua**](https://github.com/trycua/cua) | ✅ 是 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. |
