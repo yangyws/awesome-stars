@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-309-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-25-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-312-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-26-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,9 +14,9 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (104)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (105)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(21)`
-- [開源模擬器專案 (Emulators)](#emulators) `(30)`
+- [開源模擬器專案 (Emulators)](#emulators) `(31)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(27)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
@@ -26,14 +26,14 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (121)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(66)`
-- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(17)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(24)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (125)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(68)`
+- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(18)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(25)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (55)
-- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(21)`
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (54)
+- [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(20)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(30)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(4)`
 
@@ -118,6 +118,7 @@
 | [**aedurappa/CemuBones**](https://github.com/aedurappa/CemuBones) | ❌ 否 | Cemu Bones is an Android emulator |
 | [**wheresryan22/anatomy**](https://github.com/wheresryan22/anatomy) | ✅ 是 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
 | [**google-research/harness2**](https://github.com/google-research/harness2) | ✅ 是 | 暫無描述 |
+| [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | 支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案 |
 | [**Roberto-Nessy/OoT3D_Standalone_Free_Cam**](https://github.com/Roberto-Nessy/OoT3D_Standalone_Free_Cam) | ✅ 是 | 暫無描述 |
 | [**Eglantine-Community/Eglantine**](https://github.com/Eglantine-Community/Eglantine) | ✅ 是 | 支援 Windows、Linux 與 macOS 的實驗性 Switch 2 模擬器 |
 | [**phforner0/Xendroid-Plus**](https://github.com/phforner0/Xendroid-Plus) | ✅ 是 | Xendroid 強化分支，推進 Android 平台的 Xbox 360 模擬效能、遊戲相容性與影音表現 |
@@ -281,6 +282,8 @@
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ✅ 是 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
+| [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | ✅ 是 | A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. |
+| [**h4ckf0r0day/obscura**](https://github.com/h4ckf0r0day/obscura) | ✅ 是 | The headless browser for AI agents and web scraping |
 | [**TargetZero1/paperbat**](https://github.com/TargetZero1/paperbat) | ✅ 是 | Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server. |
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | ✅ 是 | The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. |
 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ✅ 是 | DeepSeek Harness: Everything is a Plugin. |
@@ -354,6 +357,7 @@
 | [**voidful/hung-yi-lee-skill**](https://github.com/voidful/hung-yi-lee-skill) | ✅ 是 | 蒸餾李宏毅老師深度學習與 Karpathy LLM 概念之 Agent 技能模組 |
 | [**htdt/godogen**](https://github.com/htdt/godogen) | ✅ 是 | 利用 Claude Code / Codex 自主進行 Godot 與 Bevy 遊戲開發的 AI 系統 |
 | [**nexu-io/open-design**](https://github.com/nexu-io/open-design) | ✅ 是 | AI 程式設計代理的 UI 設計與視覺規範外掛 |
+| [**OpenBMB/VoxCPM**](https://github.com/OpenBMB/VoxCPM) | ✅ 是 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
 | [**virgiliojr94/book-to-skill**](https://github.com/virgiliojr94/book-to-skill) | ✅ 是 | Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents. |
 | [**zhaoxuya520/reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) | ✅ 是 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
 | [**ahmedkhaleel2004/gitdiagram**](https://github.com/ahmedkhaleel2004/gitdiagram) | ✅ 是 | Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL. |
@@ -384,6 +388,7 @@
 | [**EyitoCODE/vita-native**](https://github.com/EyitoCODE/vita-native) | ✅ 是 | Android library and local build workflow for supported PS Vita games. |
 | [**toeverything/AFFiNE**](https://github.com/toeverything/AFFiNE) | ✅ 是 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.  |
 | [**jasontitus/loopedqwen**](https://github.com/jasontitus/loopedqwen) | ✅ 是 | Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff |
+| [**25Dark25/Tinycorder**](https://github.com/25Dark25/Tinycorder) | ✅ 是 | Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys. Free and open source. |
 | [**Hao0321/Editkin**](https://github.com/Hao0321/Editkin) | ✅ 是 | Editkin 社群開源版：本地優先的 AI 影片剪輯器，支援時間軸編輯與結構化 AI 指令 |
 | [**blakeblackshear/frigate**](https://github.com/blakeblackshear/frigate) | ✅ 是 | Frigate：結合即時本地物件辨識（AI）的開源網路錄影機（NVR）系統 |
 | [**btsouth/omakade**](https://github.com/btsouth/omakade) | ✅ 是 | 為 Omarchy 打造的簡潔本地優先遊戲庫介面 |
@@ -446,7 +451,6 @@
 | [**iliyami/MacSai**](https://github.com/iliyami/MacSai) | ✅ 是 | Mac Sai：Swift 6 與 SwiftUI 打造的開源 macOS 清理、系統最佳化與惡意軟體掃描工具（CleanMyMac 免費替代品） |
 | [**alchaplinsky/osoji**](https://github.com/alchaplinsky/osoji) | ✅ 是 | Osoji：Rust 開發的高速、精緻磁碟空間分析與安全清理工具 |
 | [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles) | ✅ 是 | Rust 開發的高速跨平台檔案管理器，支援分頁、雙欄、壓縮檔當資料夾與即時預覽 |
-| [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | 支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案 |
 | [**builtbybel/Bloatynosy**](https://github.com/builtbybel/Bloatynosy) | ✅ 是 | Windows 系統精簡與多餘預載移除工具 |
 | [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ✅ 是 | 透過 Wi-Fi 精簡 Android / Google TV 預載程式，打造類 Apple TV 簡潔首頁 |
 | [**opennookorg/betterwispr**](https://github.com/opennookorg/betterwispr) | ❌ 否 | macOS 開源本地優先語音聽寫 App，支援 Whisper、Parakeet 與 Apple 語音（離線隱私替代 Wispr Flow） |
@@ -478,7 +482,7 @@
 | [**subhra74/xdm**](https://github.com/subhra74/xdm) | ✅ 是 | Xtreme Download Manager：高速穩定的跨平台開源下載加速器與影音擷取工具 |
 | [**grapedjuice/ytm-rs**](https://github.com/grapedjuice/ytm-rs) | ✅ 是 | 以 Rust 開發的原生 YouTube Music 桌面播放器（無 Electron、支援同步卡拉 OK 歌詞與 30 種主題） |
 | [**coollabsio/coolify**](https://github.com/coollabsio/coolify) | ✅ 是 | 可自託管的開源 PaaS 平台（替代 Vercel / Heroku / Netlify，支援一鍵部署 360+ 服務） |
-| [**25Dark25/ObsLite**](https://github.com/25Dark25/ObsLite) | ✅ 是 | 以 Rust 開發的輕量級 OBS 風格螢幕錄影工具（支援硬體 H.264 錄製 MP4、桌面／麥克風音訊與全域快捷鍵） |
+| [**25Dark25/ObsLite**](https://github.com/25Dark25/Tinycorder) | ✅ 是 | 以 Rust 開發的輕量級 OBS 風格螢幕錄影工具（支援硬體 H.264 錄製 MP4、桌面／麥克風音訊與全域快捷鍵） |
 | [**xevrion/hatchzip**](https://github.com/xevrion/hatchzip) | ✅ 是 | 免費開源跨平台原地解壓縮工具（ZIP / 7z / RAR / tar），無需額外暫存空間 |
 | [**Reukix/Reloc**](https://github.com/Reukix/Reloc) | ✅ 是 | iOS 配件層級定位模擬器（iAP2 / MFi-v3 / NMEA） |
 | [**anefzaoui/misterdownloadmanager**](https://github.com/anefzaoui/misterdownloadmanager) | ✅ 是 | 純 Rust 從零開發的跨平台開源高速下載管理員 |
