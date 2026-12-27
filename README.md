@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-312-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-26-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-319-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-27-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,11 +14,11 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (105)
-- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(21)`
-- [開源模擬器專案 (Emulators)](#emulators) `(31)`
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (110)
+- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(23)`
+- [開源模擬器專案 (Emulators)](#emulators) `(33)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(27)`
-- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(16)`
+- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(17)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
 
 ### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (25)
@@ -26,15 +26,15 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (125)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(68)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (126)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(69)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(18)`
 - [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(25)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (54)
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (55)
 - [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(20)`
-- [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(30)`
+- [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(31)`
 - [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(4)`
 
 ---
@@ -83,6 +83,8 @@
 | [**KansoMirai/CocoonFE**](https://github.com/KansoMirai/CocoonFE) | ✅ 是 | 掌機遊戲前端啟動器專案 (CocoonFE) |
 | [**carcaschoi/tinfoil-json**](https://github.com/carcaschoi/tinfoil-json) | ❌ 否 | Switch Tinfoil JSON 索引與資源清單工具 |
 | [**hardwaresteam/BetterFrame**](https://github.com/hardwaresteam/BetterFrame) | ❌ 否 | Steam Frame 掌機／裝置功能擴充與強化工具 |
+| [**iosue-iulianus/retro-ds**](https://github.com/iosue-iulianus/retro-ds) | ✅ 是 | Your favourite classics, with the second screen they never had: Super Nintendo and PlayStation games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator. |
+| [**Lejiww/Triforge**](https://github.com/Lejiww/Triforge) | ✅ 是 | A fan-made port of A Link to the Past to C#, with a launcher, mods and a game editor. Needs your own copy of the game; no file of it is here. Not affiliated with Nintendo. |
 | [**RetroidPocket/Retroid_Dual_Screen_Add-on_Support**](https://github.com/RetroidPocket/Retroid_Dual_Screen_Add-on_Support) | ✅ 是 | Retroid Dual Screen Add-on Support |
 | [**VaderChen/AppleJuice**](https://github.com/VaderChen/AppleJuice) | ✅ 是 | Apple Silicon Mac 原生 Windows 相容層與啟動器，靜態連結 AppleJuiceKernel 執行 x86/x64 程式並將 Windows API 映射至 macOS 與 Metal |
 | [**VivaLaVent/ps5-bazzite-deck**](https://github.com/VivaLaVent/ps5-bazzite-deck) | ✅ 是 | 將 PS5 改造成 Steam 主機：搭載 Bazzite 與 Steam 遊戲模式並支援一鍵更新 |
@@ -110,6 +112,8 @@
 | [**Maddex712/WiiDS**](https://github.com/Maddex712/WiiDS) | ✅ 是 | 在 AYN Thor 原生執行 Wii 與 GameCube 遊戲並支援 NDS 風格雙螢幕的模擬器專案 |
 | [**igawa6/eden-duo**](https://github.com/igawa6/eden-duo) | ✅ 是 | 支援雙螢幕掌機的 Eden Nintendo Switch 模擬器分支 |
 | [**mkaflowski/PPSSPP-Duo**](https://github.com/mkaflowski/PPSSPP-Duo) | ✅ 是 | 支援雙螢幕顯示的 PPSSPP PSP 模擬器分支 |
+| [**rfandango/azahar-rf**](https://github.com/rfandango/azahar-rf) | ✅ 是 | An open-source 3DS emulator project based on Citra. |
+| [**kyannon/gba-ds**](https://github.com/kyannon/gba-ds) | ✅ 是 | Dual-screen GBA for your Android or Linux emulation handheld. |
 | [**Olmectron/3ds-nx**](https://github.com/Olmectron/3ds-nx) | ✅ 是 | 3DS games you own, recompiled for Nintendo Switch (private while testing) |
 | [**RoutineMiku/apkstart**](https://github.com/RoutineMiku/apkstart) | ✅ 是 | Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时 |
 | [**libretro/RetroArch**](https://github.com/libretro/RetroArch) | ✅ 是 | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. |
@@ -176,6 +180,7 @@
 | [**The412Banner/BannerHub**](https://github.com/The412Banner/BannerHub) | ✅ 是 | GameHub ReVanced 增強版，擴展 GOG、Epic 支援與介面自訂 |
 | [**kksimp/Mac.apk**](https://github.com/kksimp/Mac.apk) | ✅ 是 | 在 Apple Silicon Mac 上原生執行 Android 應用程式的工具 |
 | [**LiberNT/LiberNT**](https://github.com/LiberNT/LiberNT) | ✅ 是 | 以 C 語言開發的自由開源 Windows 相容作業系統 |
+| [**Rayekkk/FSR4Injector**](https://github.com/Rayekkk/FSR4Injector) | ✅ 是 | AMD's official FSR 4.1 in FSR 3.1+ games, for Decky Loader on SteamOS: built for RDNA 3.5 handhelds like the Legion Go 2, under Proton. One switch per game, a check that it really ran, clean rollback, no OptiScaler. |
 | [**wesmar/wsa-next**](https://github.com/wesmar/wsa-next) | ✅ 是 | WSA-Next：支援 Windows 11 的 Android 15 子系統（內建 Google Play、藍牙、Windows Hello 指紋與一鍵安裝） |
 | [**ValveSoftware/Proton**](https://github.com/ValveSoftware/Proton) | ✅ 是 | Valve 官方基於 Wine 與各組件打造的 Steam Play Windows 遊戲相容層 |
 | [**eugeniosegala/MAKO**](https://github.com/eugeniosegala/MAKO) | ✅ 是 | 基於 Vulkan 的新一代 Linux 遊戲圖形層，為 Steam Deck 與桌面 Linux 帶來補幀與畫質縮放 |
@@ -282,9 +287,10 @@
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ✅ 是 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
+| [**browser-use/jev-ultrafast**](https://github.com/browser-use/jev-ultrafast) | ✅ 是 | Fastest and cheapest web agent |
 | [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | ✅ 是 | A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. |
 | [**h4ckf0r0day/obscura**](https://github.com/h4ckf0r0day/obscura) | ✅ 是 | The headless browser for AI agents and web scraping |
-| [**TargetZero1/paperbat**](https://github.com/TargetZero1/paperbat) | ✅ 是 | Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server. |
+| [**TargetZero1/paperbat**](https://github.com/TargetZero1/paperbat) | ✅ 是 | Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server. |
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | ✅ 是 | The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. |
 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ✅ 是 | DeepSeek Harness: Everything is a Plugin. |
 | [**trycua/cua**](https://github.com/trycua/cua) | ✅ 是 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. |
@@ -480,7 +486,7 @@
 | [**LobsterTrap/tank-os**](https://github.com/LobsterTrap/tank-os) | ✅ 是 | 輕量嵌入式作業系統概念原型 |
 | [**wdzeng/shopee-coins-bot**](https://github.com/wdzeng/shopee-coins-bot) | ✅ 是 | 台灣蝦皮每日簽到與領取蝦幣自動化機器人 |
 | [**subhra74/xdm**](https://github.com/subhra74/xdm) | ✅ 是 | Xtreme Download Manager：高速穩定的跨平台開源下載加速器與影音擷取工具 |
-| [**grapedjuice/ytm-rs**](https://github.com/grapedjuice/ytm-rs) | ✅ 是 | 以 Rust 開發的原生 YouTube Music 桌面播放器（無 Electron、支援同步卡拉 OK 歌詞與 30 種主題） |
+| [**grapedjuice/ytm-rs**](https://github.com/grapedjuice/aeri) | ✅ 是 | 以 Rust 開發的原生 YouTube Music 桌面播放器（無 Electron、支援同步卡拉 OK 歌詞與 30 種主題） |
 | [**coollabsio/coolify**](https://github.com/coollabsio/coolify) | ✅ 是 | 可自託管的開源 PaaS 平台（替代 Vercel / Heroku / Netlify，支援一鍵部署 360+ 服務） |
 | [**25Dark25/ObsLite**](https://github.com/25Dark25/Tinycorder) | ✅ 是 | 以 Rust 開發的輕量級 OBS 風格螢幕錄影工具（支援硬體 H.264 錄製 MP4、桌面／麥克風音訊與全域快捷鍵） |
 | [**xevrion/hatchzip**](https://github.com/xevrion/hatchzip) | ✅ 是 | 免費開源跨平台原地解壓縮工具（ZIP / 7z / RAR / tar），無需額外暫存空間 |
@@ -490,6 +496,7 @@
 | [**hmjz100/LinkSwift**](https://github.com/hmjz100/LinkSwift) | ✅ 是 | 基於 JavaScript 的雲端硬碟直鏈下載位址擷取工具 |
 | [**vChewing/vChewing-macOS**](https://github.com/vChewing/vChewing-macOS) | ✅ 是 | 唯音輸入法 macOS 版：純 Swift 開發、同時支援注音與拼音的免費開源輸入法 |
 | [**baoxin1100/TranslatorX**](https://github.com/baoxin1100/TranslatorX) | ✅ 是 | 即時視窗文字翻譯工具，可將目標視窗內容翻譯並浮動顯示於上方 |
+| [**ZacharyQin/power-timeline**](https://github.com/ZacharyQin/power-timeline) | ✅ 是 | Battery record for Steam Deck. See current use in the Quick Access menu, and look back at earlier use. |
 | [**p0deje/Maccy**](https://github.com/p0deje/Maccy) | ✅ 是 | Lightweight clipboard manager for macOS |
 | [**mikelgmh/BunDeck**](https://github.com/mikelgmh/BunDeck) | ✅ 是 | BunDeck：以 TypeScript 開發的 Elgato Stream Deck 開源替代方案 |
 | [**nexonic-technologies/nexonic-download-manager**](https://github.com/nexonic-technologies/nexonic-download-manager) | ✅ 是 | 跨平台開源下載管理器（支援 256 連線、續傳、排程、BT 與社群影音一鍵下載） |
