@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-319-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-27-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-318-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-29-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -16,9 +16,9 @@
 
 ### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (110)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(23)`
-- [開源模擬器專案 (Emulators)](#emulators) `(33)`
+- [開源模擬器專案 (Emulators)](#emulators) `(32)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(27)`
-- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(17)`
+- [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(18)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
 
 ### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (25)
@@ -26,11 +26,11 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (126)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(69)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (127)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(68)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(18)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(25)`
-- [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(14)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(26)`
+- [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(15)`
 
 ### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (55)
 - [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(20)`
@@ -79,7 +79,7 @@
 | [**wang1025475397/Pegasus_GameRomManager**](https://github.com/wang1025475397/Pegasus_GameRomManager) | ❌ 否 | Pegasus 遊戲 ROM 管理工具，支援線上抓取遊戲媒體與封面資訊 |
 | [**retrohrai/Releases**](https://github.com/retrohrai/Releases) | ❌ 否 | RetroHR 發布庫，掌機復古遊戲相關支援套件 |
 | [**JoeCorrell/wemu-release**](https://github.com/JoeCorrell/wemu-release) | ❌ 否 | wemu 掌機模擬與啟動器發布版本 |
-| [**Droid-Deck/DroidDeck**](https://github.com/Droid-Deck/DroidDeck) | ✅ 是 | 將 SteamOS 遊戲體驗帶到 Android 掌機的遊戲前端啟動器 |
+| [**Droid-Deck/DroidDeck**](https://github.com/Droid-Deck/DroidDeck) | ❌ 否 | 將 SteamOS 遊戲體驗帶到 Android 掌機的遊戲前端啟動器 |
 | [**KansoMirai/CocoonFE**](https://github.com/KansoMirai/CocoonFE) | ✅ 是 | 掌機遊戲前端啟動器專案 (CocoonFE) |
 | [**carcaschoi/tinfoil-json**](https://github.com/carcaschoi/tinfoil-json) | ❌ 否 | Switch Tinfoil JSON 索引與資源清單工具 |
 | [**hardwaresteam/BetterFrame**](https://github.com/hardwaresteam/BetterFrame) | ❌ 否 | Steam Frame 掌機／裝置功能擴充與強化工具 |
@@ -122,7 +122,6 @@
 | [**aedurappa/CemuBones**](https://github.com/aedurappa/CemuBones) | ❌ 否 | Cemu Bones is an Android emulator |
 | [**wheresryan22/anatomy**](https://github.com/wheresryan22/anatomy) | ✅ 是 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
 | [**google-research/harness2**](https://github.com/google-research/harness2) | ✅ 是 | 暫無描述 |
-| [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | 支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案 |
 | [**Roberto-Nessy/OoT3D_Standalone_Free_Cam**](https://github.com/Roberto-Nessy/OoT3D_Standalone_Free_Cam) | ✅ 是 | 暫無描述 |
 | [**Eglantine-Community/Eglantine**](https://github.com/Eglantine-Community/Eglantine) | ✅ 是 | 支援 Windows、Linux 與 macOS 的實驗性 Switch 2 模擬器 |
 | [**phforner0/Xendroid-Plus**](https://github.com/phforner0/Xendroid-Plus) | ✅ 是 | Xendroid 強化分支，推進 Android 平台的 Xbox 360 模擬效能、遊戲相容性與影音表現 |
@@ -173,7 +172,7 @@
 
 | 儲存庫名稱 | 提供程式碼 | 專案定位與亮點特色 |
 | :--- | :---: | :--- |
-| [**WinNative-Emu/WinNative**](https://github.com/WinNative-Emu/WinNative) | ✅ 是 | Android 平台上直接執行 Windows 遊戲之原生環境工具 |
+| [**WinNative-Emu/WinNative**](https://github.com/WinNative-Emu/WinNative) | ❌ 否 | Android 平台上直接執行 Windows 遊戲之原生環境工具 |
 | [**utkarshdalal/GameNative**](https://github.com/utkarshdalal/GameNative) | ✅ 是 | Android 上原生執行 Steam、Epic、GOG 等 PC 遊戲的啟動與相容層 |
 | [**brunodev85/winlator**](https://github.com/brunodev85/winlator) | ✅ 是 | 經典 Android 執行 Windows (x86_64) 應用程式與 PC 遊戲之轉譯容器 |
 | [**Producdevity/gamehub-lite**](https://github.com/Producdevity/gamehub-lite) | ✅ 是 | GameHub Lite 社群維護修改版，支援掌機遊戲啟動 |
@@ -184,6 +183,7 @@
 | [**wesmar/wsa-next**](https://github.com/wesmar/wsa-next) | ✅ 是 | WSA-Next：支援 Windows 11 的 Android 15 子系統（內建 Google Play、藍牙、Windows Hello 指紋與一鍵安裝） |
 | [**ValveSoftware/Proton**](https://github.com/ValveSoftware/Proton) | ✅ 是 | Valve 官方基於 Wine 與各組件打造的 Steam Play Windows 遊戲相容層 |
 | [**eugeniosegala/MAKO**](https://github.com/eugeniosegala/MAKO) | ✅ 是 | 基於 Vulkan 的新一代 Linux 遊戲圖形層，為 Steam Deck 與桌面 Linux 帶來補幀與畫質縮放 |
+| [**libracoder/kiri**](https://github.com/libracoder/kiri) | ✅ 是 | 支援 macOS、Windows 與 Linux 的輕量快速容器執行環境，並內建免費 Ngrok 替代方案 |
 | [**kuscholar/iDeck**](https://github.com/kuscholar/iDeck) | ✅ 是 | 將 Steam Big Picture 大螢幕遊戲體驗帶到 iOS 裝置 |
 | [**fxgl/steamac**](https://github.com/fxgl/steamac) | ✅ 是 | 在 Apple Silicon Mac 上透過輕量虛擬機（libkrun + Venus + MoltenVK）執行 Valve 官方 ARM64 SteamOS |
 | [**KytyPS5/KytyPS5**](https://github.com/KytyPS5/KytyPS5) | ✅ 是 | 支援 Windows、Linux 與 macOS 的 PlayStation 5 轉譯相容層 |
@@ -290,7 +290,6 @@
 | [**browser-use/jev-ultrafast**](https://github.com/browser-use/jev-ultrafast) | ✅ 是 | Fastest and cheapest web agent |
 | [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | ✅ 是 | A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. |
 | [**h4ckf0r0day/obscura**](https://github.com/h4ckf0r0day/obscura) | ✅ 是 | The headless browser for AI agents and web scraping |
-| [**TargetZero1/paperbat**](https://github.com/TargetZero1/paperbat) | ✅ 是 | Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server. |
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | ✅ 是 | The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. |
 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ✅ 是 | DeepSeek Harness: Everything is a Plugin. |
 | [**trycua/cua**](https://github.com/trycua/cua) | ✅ 是 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. |
@@ -392,6 +391,7 @@
 | [**joshhu/looped-qwen4-4spark**](https://github.com/joshhu/looped-qwen4-4spark) | ✅ 是 | 使用 4 台 DGX Spark 從原版 Qwen4-35B-A3B 訓練 Looped Transformer 的原理、腳本與完整訓練紀錄 |
 | [**index-tts/index-tts**](https://github.com/index-tts/index-tts) | ✅ 是 | 工業級可控且高效率的零樣本語音合成系統 (Zero-Shot TTS) |
 | [**EyitoCODE/vita-native**](https://github.com/EyitoCODE/vita-native) | ✅ 是 | Android library and local build workflow for supported PS Vita games. |
+| [**spin311/epic-free-games-claim**](https://github.com/spin311/epic-free-games-claim) | ✅ 是 | Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.0). |
 | [**toeverything/AFFiNE**](https://github.com/toeverything/AFFiNE) | ✅ 是 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.  |
 | [**jasontitus/loopedqwen**](https://github.com/jasontitus/loopedqwen) | ✅ 是 | Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff |
 | [**25Dark25/Tinycorder**](https://github.com/25Dark25/Tinycorder) | ✅ 是 | Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys. Free and open source. |
@@ -421,6 +421,7 @@
 | [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) | ✅ 是 | 香港大學開源終身個人化 AI 家教輔導系統 |
 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | ✅ 是 | 即時全球地緣與情報監控儀表板 (WorldMonitor) |
 | [**bilawalsidhu/gods-eye-view**](https://github.com/bilawalsidhu/gods-eye-view) | ✅ 是 | 真實開源空間情報與 3D 地球衛星軌跡即時視覺化模擬器 |
+| [**TargetZero1/paperbat**](https://github.com/TargetZero1/paperbat) | ✅ 是 | Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server. |
 | [**yuhuan-dev/antigravity-usage-monitor**](https://github.com/yuhuan-dev/antigravity-usage-monitor) | ✅ 是 | Google Antigravity 即時用量監控工具，追蹤 Token、上下文視窗、配額、TPS、TTFT 與子代理分析 |
 | [**sherlock-project/sherlock**](https://github.com/sherlock-project/sherlock) | ✅ 是 | 透過使用者名稱跨各大社群網站搜尋帳號蹤跡的開源工具 |
 | [**hiroi-sora/Umi-OCR**](https://github.com/hiroi-sora/Umi-OCR) | ✅ 是 | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 |
@@ -510,7 +511,7 @@
 | :--- | :---: | :--- |
 | [**arendst/Tasmota**](https://github.com/arendst/Tasmota) | ✅ 是 | 經典 ESP8266 與 ESP32 開源物聯網替代韌體 (支援 MQTT/Home Assistant) |
 | [**espressif/esptool**](https://github.com/espressif/esptool) | ✅ 是 | 樂鑫官方 ESP8266 / ESP32 晶片序列埠燒錄與韌體管理工具 |
-| [**ctsite/KazeBridge32**](https://github.com/ctsite/KazeBridge32) | ✅ 是 | ESP32 firmware that bridges Wi-Fi air conditioners, dehumidifiers, air purifiers and fans from Daikin, Panasonic and Hitachi (Taiwan), Mitsubishi Heavy Industries, Dyson and others to Apple Home over HomeKit or Matter, and to MQTT with Home Assistant discovery. |
+| [**ctsite/KazeBridge32**](https://github.com/ctsite/KazeBridge32) | ✅ 是 | ESP32 firmware that bridges Wi-Fi air conditioners, dehumidifiers, air purifiers and fans from Daikin, Panasonic and Hitachi (Taiwan), Mitsubishi Heavy Industries, Airzone, Dyson and others to Apple Home over HomeKit or Matter, and to MQTT with Home Assistant discovery. |
 | [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | ✅ 是 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
 
 [⬆ 回到目錄導覽](#toc)
