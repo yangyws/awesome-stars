@@ -1,6 +1,6 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-318-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-319-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-29-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
@@ -14,10 +14,10 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (110)
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (111)
 - [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(23)`
 - [開源模擬器專案 (Emulators)](#emulators) `(32)`
-- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(27)`
+- [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(28)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(18)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
 
@@ -158,6 +158,7 @@
 | [**easyworld/hekate**](https://github.com/easyworld/hekate) | ✅ 是 | 任天堂 Switch 繁體/簡體中文圖形介面引導載入程式 (Hekate) |
 | [**rushiranpise/Shizuku-Next**](https://github.com/rushiranpise/Shizuku-Next) | ✅ 是 | 功能更豐富的 Shizuku 分支版本，強化設定流程、穩定度、介面與更多啟動方式 |
 | [**gaho727/rockmanx-survivors**](https://github.com/gaho727/rockmanx-survivors) | ❌ 否 | 洛克人 X 主題倖存者風格同人遊戲專案 |
+| [**ezBuilder/modiv**](https://github.com/ezBuilder/modiv) | ✅ 是 | 26 native macOS flagship studios in one ~47 MB Swift + Rust app. Replaces $1,227/yr of paid utilities (Logi Options+, BetterDisplay, Rectangle, Paste, CleanMyMac). 0-Byte uninstall, GPL-3.0. |
 | [**Cosmo/pectin**](https://github.com/Cosmo/pectin) | ✅ 是 | Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration. |
 | [**locutus5382/Heimdall**](https://github.com/locutus5382/Heimdall) | ✅ 是 | We analyze how the handheld behaves, not how many frames the game renders. Read-only telemetry collector, session Start/Stop, a foreground recorder process, CPU/GPU temperatures and loads, frequency readings, RAM measurements, a Quick Settings tile, and CSV export. No network access. No root. absolutely closed app with no outside communication. |
 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | ✅ 是 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
@@ -288,7 +289,7 @@
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
 | [**browser-use/jev-ultrafast**](https://github.com/browser-use/jev-ultrafast) | ✅ 是 | Fastest and cheapest web agent |
-| [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | ✅ 是 | A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. |
+| [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | ✅ 是 | New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich. |
 | [**h4ckf0r0day/obscura**](https://github.com/h4ckf0r0day/obscura) | ✅ 是 | The headless browser for AI agents and web scraping |
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | ✅ 是 | The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. |
 | [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ✅ 是 | DeepSeek Harness: Everything is a Plugin. |
