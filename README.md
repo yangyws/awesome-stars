@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-320-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-30-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-344-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-31-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,9 +14,9 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (111)
-- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(23)`
-- [開源模擬器專案 (Emulators)](#emulators) `(32)`
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (113)
+- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(24)`
+- [開源模擬器專案 (Emulators)](#emulators) `(33)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(28)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(18)`
 - [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
@@ -26,16 +26,16 @@
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (128)
-- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(69)`
-- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(18)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(26)`
-- [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(15)`
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (141)
+- [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(78)`
+- [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(19)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(27)`
+- [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(17)`
 
-### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (55)
+### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (57)
 - [作業系統優化與瘦身 (OS Optimizer & Debloat)](#os-optimizer-and-debloat) `(20)`
 - [實用周邊與日常生產力工具 (Productivity Tools)](#productivity-tools) `(31)`
-- [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(4)`
+- [嵌入式硬體與韌體工具 (Embedded & IoT)](#embedded-and-iot) `(6)`
 
 ---
 
@@ -83,7 +83,8 @@
 | [**KansoMirai/CocoonFE**](https://github.com/KansoMirai/CocoonFE) | ✅ 是 | 掌機遊戲前端啟動器專案 (CocoonFE) |
 | [**carcaschoi/tinfoil-json**](https://github.com/carcaschoi/tinfoil-json) | ❌ 否 | Switch Tinfoil JSON 索引與資源清單工具 |
 | [**hardwaresteam/BetterFrame**](https://github.com/hardwaresteam/BetterFrame) | ❌ 否 | Steam Frame 掌機／裝置功能擴充與強化工具 |
-| [**iosue-iulianus/retro-ds**](https://github.com/iosue-iulianus/retro-ds) | ✅ 是 | Your favourite classics, with the second screen they never had: Super Nintendo and PlayStation games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator. |
+| [**EreCore/NX2Phone**](https://github.com/EreCore/NX2Phone) | ✅ 是 | LineageOS 24.0 (Android 17) on Nintendo Switch 2, as a homebrew application. |
+| [**iosue-iulianus/retro-ds**](https://github.com/iosue-iulianus/retro-ds) | ✅ 是 | Your favourite classics, with the second screen they never had: Super Nintendo, PlayStation and Dreamcast games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator. |
 | [**Lejiww/Triforge**](https://github.com/Lejiww/Triforge) | ✅ 是 | A fan-made port of A Link to the Past to C#, with a launcher, mods and a game editor. Needs your own copy of the game; no file of it is here. Not affiliated with Nintendo. |
 | [**RetroidPocket/Retroid_Dual_Screen_Add-on_Support**](https://github.com/RetroidPocket/Retroid_Dual_Screen_Add-on_Support) | ✅ 是 | Retroid Dual Screen Add-on Support |
 | [**VaderChen/AppleJuice**](https://github.com/VaderChen/AppleJuice) | ✅ 是 | Apple Silicon Mac 原生 Windows 相容層與啟動器，靜態連結 AppleJuiceKernel 執行 x86/x64 程式並將 Windows API 映射至 macOS 與 Metal |
@@ -112,6 +113,7 @@
 | [**Maddex712/WiiDS**](https://github.com/Maddex712/WiiDS) | ✅ 是 | 在 AYN Thor 原生執行 Wii 與 GameCube 遊戲並支援 NDS 風格雙螢幕的模擬器專案 |
 | [**igawa6/eden-duo**](https://github.com/igawa6/eden-duo) | ✅ 是 | 支援雙螢幕掌機的 Eden Nintendo Switch 模擬器分支 |
 | [**mkaflowski/PPSSPP-Duo**](https://github.com/mkaflowski/PPSSPP-Duo) | ✅ 是 | 支援雙螢幕顯示的 PPSSPP PSP 模擬器分支 |
+| [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | ✅ 是 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
 | [**rfandango/azahar-rf**](https://github.com/rfandango/azahar-rf) | ✅ 是 | An open-source 3DS emulator project based on Citra. |
 | [**kyannon/gba-ds**](https://github.com/kyannon/gba-ds) | ✅ 是 | Dual-screen GBA for your Android or Linux emulation handheld. |
 | [**Olmectron/3ds-nx**](https://github.com/Olmectron/3ds-nx) | ✅ 是 | 3DS games you own, recompiled for Nintendo Switch (private while testing) |
@@ -283,11 +285,20 @@
 | [**NousResearch/hermes-plugin-backsearch**](https://github.com/NousResearch/hermes-plugin-backsearch) | ✅ 是 | Hermes Agent 外掛：提供時間切片歷史新聞搜尋與擷取 |
 | [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) | ✅ 是 | 多平台社群軟體 (Discord/Telegram 等) AI 代理與 LLM 外掛框架 |
 | [**agenvoy/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ✅ 是 | 單一 Go 執行檔自託管 AI 代理，具備自我修復工具與沙盒測試能力 |
-| [**bytedance/UI-TARS-desktop**](https://github.com/bytedance/UI-TARS-desktop) | ✅ 是 | 多模態 GUI 視覺操控 AI 代理框架 (UI-TARS) |
+| [**bytedance/UI-TARS-desktop**](https://github.com/bytedance/UI-TARS-desktop) | ❌ 否 | 多模態 GUI 視覺操控 AI 代理框架 (UI-TARS) |
 | [**onyx-dot-app/onyx**](https://github.com/onyx-dot-app/onyx) | ✅ 是 | 企業級開源 AI 知識庫檢索與多模型對話平台 (原 Danswer) |
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ✅ 是 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
+| [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | ✅ 是 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | ✅ 是 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| [**kajisho5/ffmpeg-skill**](https://github.com/kajisho5/ffmpeg-skill) | ✅ 是 | Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys. |
+| [**marcohildebrandmh-ops/booca-all-sports**](https://github.com/marcohildebrandmh-ops/booca-all-sports) | ✅ 是 | Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md. |
+| [**saadkamal/opensky**](https://github.com/saadkamal/opensky) | ✅ 是 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. |
+| [**DeusData/codebase-memory-mcp**](https://github.com/DeusData/codebase-memory-mcp) | ✅ 是 | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. |
+| [**trailhq/Trail-Code**](https://github.com/trailhq/Trail-Code) | ✅ 是 | Run 10x more Claude Code/Codex sessions without losing track. Answer them all from one place. Share a live session with a teammate when you need help. Team memory saves past decisions, so agents don't ask twice. |
+| [**OpenMontageInc/OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) | ✅ 是 | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. |
+| [**msitarzewski/agency-agents**](https://github.com/msitarzewski/agency-agents) | ✅ 是 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. |
 | [**lexmount/moli**](https://github.com/lexmount/moli) | ✅ 是 | Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust |
 | [**browser-use/jev-ultrafast**](https://github.com/browser-use/jev-ultrafast) | ✅ 是 | Fastest and cheapest web agent |
 | [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | ✅ 是 | New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich. |
@@ -314,7 +325,7 @@
 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ✅ 是 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
 | [**Derrors/iphone-control**](https://github.com/Derrors/iphone-control) | ✅ 是 | 從 Linux 透過 USB 控制實體 iPhone（免 Mac 與付費開發者帳號）並暴露為 AI 代理 MCP 工具 |
 | [**openabdev/openab-computer**](https://github.com/openabdev/openab-computer) | ✅ 是 | OpenAB Computer：透過 MCP 將 Mac 或 Linux 桌面操作能力開放給 AI 代理 |
-| [**isair/jarvis**](https://github.com/isair/jarvis) | ✅ 是 | 100% 私密本地化的桌面 AI 助理，支援無限 MCP 工具、自我學習記憶與本地語音聽寫（跨平台免費 Wispr Flow 替代品） |
+| [**ilyssa-software/jarvis**](https://github.com/ilyssa-software/jarvis) | ✅ 是 | A 100% private and local AI assistant for your desktop. Always present, able to jump into conversations. Supports unlimited MCP tools and unlimited memory with self-learning. Free WisprFlow alternative with its dictation support. Runs on macOS, Windows and Linux. |
 | [**mjmirza/app-store-compliance**](https://github.com/mjmirza/app-store-compliance) | ✅ 是 | App Store 與 Google Play 送審合規檢查手冊與 AI 技能，涵蓋 128 種退件模式與隱私清單驗證 |
 | [**EL4CTEO/fast-anything**](https://github.com/EL4CTEO/fast-anything) | ✅ 是 | 免整個重寫成 Rust：先剖析程式效能瓶頸，只用 AI 代理將最慢的 5% 熱點函式改寫並驗證行為一致 |
 | [**INK-Q/agy-fast**](https://github.com/INK-Q/agy-fast) | ✅ 是 | Google Antigravity 無侵入式 MCP 加速外掛，大幅減少 LLM 往返輪次、Token 消耗與上傳流量 |
@@ -364,6 +375,7 @@
 | [**voidful/hung-yi-lee-skill**](https://github.com/voidful/hung-yi-lee-skill) | ✅ 是 | 蒸餾李宏毅老師深度學習與 Karpathy LLM 概念之 Agent 技能模組 |
 | [**htdt/godogen**](https://github.com/htdt/godogen) | ✅ 是 | 利用 Claude Code / Codex 自主進行 Godot 與 Bevy 遊戲開發的 AI 系統 |
 | [**nexu-io/open-design**](https://github.com/nexu-io/open-design) | ✅ 是 | AI 程式設計代理的 UI 設計與視覺規範外掛 |
+| [**xinntao/Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) | ✅ 是 | Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration. |
 | [**OpenBMB/VoxCPM**](https://github.com/OpenBMB/VoxCPM) | ✅ 是 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
 | [**virgiliojr94/book-to-skill**](https://github.com/virgiliojr94/book-to-skill) | ✅ 是 | Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents. |
 | [**zhaoxuya520/reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) | ✅ 是 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
@@ -392,6 +404,7 @@
 | [**resemble-ai/chatterbox**](https://github.com/resemble-ai/chatterbox) | ✅ 是 | Resemble AI 開源的頂尖語音合成（SoTA TTS）模型 |
 | [**joshhu/looped-qwen4-4spark**](https://github.com/joshhu/looped-qwen4-4spark) | ✅ 是 | 使用 4 台 DGX Spark 從原版 Qwen4-35B-A3B 訓練 Looped Transformer 的原理、腳本與完整訓練紀錄 |
 | [**index-tts/index-tts**](https://github.com/index-tts/index-tts) | ✅ 是 | 工業級可控且高效率的零樣本語音合成系統 (Zero-Shot TTS) |
+| [**layer8labs8/beebit**](https://github.com/layer8labs8/beebit) | ✅ 是 | ~3.3MB single-file pure-Rust GGUF LLM engine (0 external crates) — Desktop App, TUI, OpenAI/Ollama API, MCP server, C DLL & BitNet 1.58-bit |
 | [**EyitoCODE/vita-native**](https://github.com/EyitoCODE/vita-native) | ✅ 是 | Android library and local build workflow for supported PS Vita games. |
 | [**spin311/epic-free-games-claim**](https://github.com/spin311/epic-free-games-claim) | ✅ 是 | Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.0). |
 | [**toeverything/AFFiNE**](https://github.com/toeverything/AFFiNE) | ✅ 是 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.  |
@@ -423,6 +436,8 @@
 | [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) | ✅ 是 | 香港大學開源終身個人化 AI 家教輔導系統 |
 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | ✅ 是 | 即時全球地緣與情報監控儀表板 (WorldMonitor) |
 | [**bilawalsidhu/gods-eye-view**](https://github.com/bilawalsidhu/gods-eye-view) | ✅ 是 | 真實開源空間情報與 3D 地球衛星軌跡即時視覺化模擬器 |
+| [**KnifeLemon/Filee**](https://github.com/KnifeLemon/Filee) | ✅ 是 | Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.. |
+| [**T8RIN/ImageToolbox**](https://github.com/T8RIN/ImageToolbox) | ✅ 是 | 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options |
 | [**TargetZero1/paperbat**](https://github.com/TargetZero1/paperbat) | ✅ 是 | Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server. |
 | [**yuhuan-dev/antigravity-usage-monitor**](https://github.com/yuhuan-dev/antigravity-usage-monitor) | ✅ 是 | Google Antigravity 即時用量監控工具，追蹤 Token、上下文視窗、配額、TPS、TTFT 與子代理分析 |
 | [**sherlock-project/sherlock**](https://github.com/sherlock-project/sherlock) | ✅ 是 | 透過使用者名稱跨各大社群網站搜尋帳號蹤跡的開源工具 |
@@ -513,6 +528,8 @@
 | :--- | :---: | :--- |
 | [**arendst/Tasmota**](https://github.com/arendst/Tasmota) | ✅ 是 | 經典 ESP8266 與 ESP32 開源物聯網替代韌體 (支援 MQTT/Home Assistant) |
 | [**espressif/esptool**](https://github.com/espressif/esptool) | ✅ 是 | 樂鑫官方 ESP8266 / ESP32 晶片序列埠燒錄與韌體管理工具 |
+| [**ctsite/ChiriBridge32**](https://github.com/ctsite/ChiriBridge32) | ✅ 是 | ESP32-S3 firmware that gives Roborock robot vacuums a home page of their own: live map, room cleaning, live video and schedules, with HomeKit, Matter and MQTT |
+| [**mikroverk/esp32sim**](https://github.com/mikroverk/esp32sim) | ✅ 是 | Open-source ESP32 emulator. Run real firmware locally or in your browser — no hardware, no cloud, no subscription. |
 | [**ctsite/KazeBridge32**](https://github.com/ctsite/KazeBridge32) | ✅ 是 | ESP32 firmware that bridges Wi-Fi air conditioners, dehumidifiers, air purifiers and fans from Daikin, Panasonic and Hitachi (Taiwan), Mitsubishi Heavy Industries, Airzone, Dyson and others to Apple Home over HomeKit or Matter, and to MQTT with Home Assistant discovery. |
 | [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | ✅ 是 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
 
