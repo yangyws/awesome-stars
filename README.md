@@ -1,7 +1,7 @@
 # 🌟 yangyws 的 GitHub 標記星號分類庫 (Awesome Stars)
 
-[![Stars Count](https://img.shields.io/badge/Total%20Stars-344-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-31-green?style=for-the-badge)](https://github.com/yangyws)
+[![Stars Count](https://img.shields.io/badge/Total%20Stars-351-blue?style=for-the-badge&logo=github)](https://github.com/yangyws?tab=stars)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2027-01-01-green?style=for-the-badge)](https://github.com/yangyws)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 > 本儲存庫為 **@yangyws** 在 GitHub 上已標記星號（Starred）的優質開源專案全方位分類索引。
@@ -14,22 +14,22 @@
 
 ### 📂 [🇹🇼 掌機繁體中文化共存版 (Handheld Coexistence)](#chinese-coexistence) (7)
 
-### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (113)
-- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(24)`
+### 📂 [🎮 掌機遊戲、模擬器與硬體調校 (Handheld Gaming & Emulators)](#handheld-gaming-emulators) (116)
+- [掌機系統與前端啟動器 (Launchers & Frontends)](#handheld-launchers) `(26)`
 - [開源模擬器專案 (Emulators)](#emulators) `(33)`
 - [硬體調校、雙螢幕補丁與遊戲輔助 (Tweaks & Mods)](#tweaks-and-mods) `(28)`
 - [Windows 轉譯與相容層 (Windows on ARM & Compatibility)](#windows-compatibility) `(18)`
-- [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(10)`
+- [控制器與遊戲輸入周邊 (Controllers & Peripherals)](#controllers-and-peripherals) `(11)`
 
 ### 📂 [📡 串流、遠端遙控與跨裝置協作 (Streaming & Remote Control)](#streaming-and-remote-control) (25)
 - [Moonlight & Sunshine 生態系](#moonlight-and-sunshine) `(6)`
 - [PlayStation / Xbox / 雲端串流](#console-and-cloud-streaming) `(9)`
 - [跨裝置控制與桌面協作 (Remote Desktop & Control)](#remote-desktop-and-control) `(10)`
 
-### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (141)
+### 📂 [🤖 AI 代理、邊緣運算與開發輔助 (AI Agents & LLM DevTools)](#ai-agents-and-llm-devtools) (142)
 - [AI 代理與 Harness 框架 (Agents & Harness)](#ai-agents-and-harness) `(78)`
 - [Token 優化、程式碼圖譜與 Skills](#token-optimization-and-skills) `(19)`
-- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(27)`
+- [邊緣 AI 與本地模型推論 (Edge AI & Local Inference)](#edge-ai-and-local-inference) `(28)`
 - [文件解析、RAG 與情資視覺化 (Doc Scraping & Intelligence)](#doc-scraping-and-intelligence) `(17)`
 
 ### 📂 [🛠️ 系統優化、桌面工具與嵌入式 (System Utilities & IoT)](#system-utilities-and-iot) (57)
@@ -83,6 +83,8 @@
 | [**KansoMirai/CocoonFE**](https://github.com/KansoMirai/CocoonFE) | ✅ 是 | 掌機遊戲前端啟動器專案 (CocoonFE) |
 | [**carcaschoi/tinfoil-json**](https://github.com/carcaschoi/tinfoil-json) | ❌ 否 | Switch Tinfoil JSON 索引與資源清單工具 |
 | [**hardwaresteam/BetterFrame**](https://github.com/hardwaresteam/BetterFrame) | ❌ 否 | Steam Frame 掌機／裝置功能擴充與強化工具 |
+| [**adrigm/avalon-releases**](https://github.com/adrigm/avalon-releases) | ✅ 是 | A free launcher for Android handhelds. Made for two screens, at home on one. |
+| [**iagoesteevezz/toysRust**](https://github.com/iagoesteevezz/toysRust) | ✅ 是 | A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process. |
 | [**EreCore/NX2Phone**](https://github.com/EreCore/NX2Phone) | ✅ 是 | LineageOS 24.0 (Android 17) on Nintendo Switch 2, as a homebrew application. |
 | [**iosue-iulianus/retro-ds**](https://github.com/iosue-iulianus/retro-ds) | ✅ 是 | Your favourite classics, with the second screen they never had: Super Nintendo, PlayStation and Dreamcast games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator. |
 | [**Lejiww/Triforge**](https://github.com/Lejiww/Triforge) | ✅ 是 | A fan-made port of A Link to the Past to C#, with a launcher, mods and a game editor. Needs your own copy of the game; no file of it is here. Not affiliated with Nintendo. |
@@ -206,6 +208,7 @@
 | [**OpenStickCommunity/GP2040-CE**](https://github.com/OpenStickCommunity/GP2040-CE) | ✅ 是 | 基於 RP2040 的開源多平台低延遲搖桿/格鬥手把韌體 |
 | [**sezanzeb/input-remapper**](https://github.com/sezanzeb/input-remapper) | ✅ 是 | Linux / 掌機裝置按鍵映射與巨集客製化工具 |
 | [**SplitScreen-Me/splitscreenme-nucleus**](https://github.com/SplitScreen-Me/splitscreenme-nucleus) | ✅ 是 | Nucleus Co-op 本地多人分割螢幕同樂多開管理工具 |
+| [**azijnwater/Voimathor**](https://github.com/azijnwater/Voimathor) | ✅ 是 | Voimathor is one app for the AYN Thor: power, fan, sleep, stick lights, instant replay and the bottom-screen panel. |
 | [**AprilNEA/OpenLogi**](https://github.com/AprilNEA/OpenLogi) | ✅ 是 | ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry. |
 | [**Hidotu-Labs/AvoryOS**](https://github.com/Hidotu-Labs/AvoryOS) | ✅ 是 | 64 bit Open source Operating System that is compatible with linux ABI https://discord.gg/2kdRMbjTfu |
 | [**DM74164/TaskbarPopup**](https://github.com/DM74164/TaskbarPopup) | ✅ 是 | Windows 10/11即用即走式任务栏：窗口最大化时自动藏起任务栏并铺满屏幕，使用按键快捷呼出迷你任务栏。Windows 10/11 Use-and-Go Taskbar: auto-hides and lets the window fill the screen whenever it's maximized; a hotkey instantly summons a mini taskbar. |
@@ -290,7 +293,7 @@
 | [**dongsheng123132/u-claw**](https://github.com/dongsheng123132/u-claw) | ✅ 是 | OpenClaw AI 助理離線免安裝整合環境 |
 | [**shengyu-meng/ClawLibrary**](https://github.com/shengyu-meng/ClawLibrary) | ✅ 是 | 2D 像素遊戲風格的 AI 代理控制中心與視覺化介面 |
 | [**anthropics/financial-services**](https://github.com/anthropics/financial-services) | ✅ 是 | Anthropic 官方金融服務相關 AI 應用與工具資源 |
-| [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | ✅ 是 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | ✅ 是 | Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled. |
 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | ✅ 是 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 | [**kajisho5/ffmpeg-skill**](https://github.com/kajisho5/ffmpeg-skill) | ✅ 是 | Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys. |
 | [**marcohildebrandmh-ops/booca-all-sports**](https://github.com/marcohildebrandmh-ops/booca-all-sports) | ✅ 是 | Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md. |
@@ -309,7 +312,7 @@
 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | ✅ 是 | The Open Standard for Generative UI |
 | [**duozokker/bridge-anything**](https://github.com/duozokker/bridge-anything) | ❌ 否 | Your app needs data from software without an API. An agent skill that builds the bridge (REST, MCP, CLI) with REA. |
 | [**zheznanohana/nekodrop**](https://github.com/zheznanohana/nekodrop) | ✅ 是 | One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。 |
-| [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | ✅ 是 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | ✅ 是 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more. |
 | [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) | ✅ 是 | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. |
 | [**genspark-ai/genoffice**](https://github.com/genspark-ai/genoffice) | ✅ 是 | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. |
 | [**VaderChen/AgenticOS**](https://github.com/VaderChen/AgenticOS) | ✅ 是 | AgenticOS is an agent operating system for x64 and ARM64, built with Rust services and a native desktop. |
@@ -404,6 +407,7 @@
 | [**resemble-ai/chatterbox**](https://github.com/resemble-ai/chatterbox) | ✅ 是 | Resemble AI 開源的頂尖語音合成（SoTA TTS）模型 |
 | [**joshhu/looped-qwen4-4spark**](https://github.com/joshhu/looped-qwen4-4spark) | ✅ 是 | 使用 4 台 DGX Spark 從原版 Qwen4-35B-A3B 訓練 Looped Transformer 的原理、腳本與完整訓練紀錄 |
 | [**index-tts/index-tts**](https://github.com/index-tts/index-tts) | ✅ 是 | 工業級可控且高效率的零樣本語音合成系統 (Zero-Shot TTS) |
+| [**localsend/localsend**](https://github.com/localsend/localsend) | ✅ 是 | An open-source cross-platform alternative to AirDrop |
 | [**layer8labs8/beebit**](https://github.com/layer8labs8/beebit) | ✅ 是 | ~3.3MB single-file pure-Rust GGUF LLM engine (0 external crates) — Desktop App, TUI, OpenAI/Ollama API, MCP server, C DLL & BitNet 1.58-bit |
 | [**EyitoCODE/vita-native**](https://github.com/EyitoCODE/vita-native) | ✅ 是 | Android library and local build workflow for supported PS Vita games. |
 | [**spin311/epic-free-games-claim**](https://github.com/spin311/epic-free-games-claim) | ✅ 是 | Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.0). |
